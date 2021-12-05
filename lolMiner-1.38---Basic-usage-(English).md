@@ -1,6 +1,6 @@
 This page describes to start basic mining until lolMiner 1.25 and newer.
 
-For a detailed list of more lolMiner parameters you can check `lolMiner -h`.
+For a detailed list of more lolMiner parameters you can check `lolMiner -h` or see below.
 
 ## Basic parameters in command line
 
@@ -96,8 +96,9 @@ or
 
 `lolMiner --coin GRIN-C32 --pool asia-grin.2miners.com:3030 --user 2aHR0cHM6Ly9ncmluLmJpdG1lc2guY29tL3d1Q3BLeW5kVllZanFQQm1ldHRCNWJjMjE2.workerName`
 
-Start mining BeamHash I with personalization for DEFIs on sunpool:
 
-`lolMiner -a BEAM-I --pers GrimmPOW --pool defis.sunpool.top:3334 --user 32f2e8765c2e8f5ea41becc5f397024c94d80cc5fc50ee917af23b260ecb3a5f.workerName`
+
+
+
 
 
