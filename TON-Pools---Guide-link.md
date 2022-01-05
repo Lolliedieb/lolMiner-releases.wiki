@@ -18,4 +18,4 @@ https://pool.tonuniverse.com
 
 [HiveOS Guide](https://medium.com/@jgonzi/multi-pool-ton-mining-hiveos-d1ea6903cc34)
 
-[Guide MMPOS](https://medium.com/@jgonzi/multi-pool-ton-mining-mmpos-cc843679130b)
+[MMPOS Guide](https://medium.com/@jgonzi/multi-pool-ton-mining-mmpos-cc843679130b)
