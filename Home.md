@@ -1,6 +1,7 @@
 ## English:
 * [lolMiner 1.25 Basic usage ](https://github.com/Lolliedieb/lolMiner-releases/wiki/lolMiner-1.38---Basic-usage-(English))
 * [lolMiner 1.25 Extra Parameters](https://github.com/Lolliedieb/lolMiner-releases/wiki/lolMiner-1.25---Extra-Parameters-(English)) 
+* [TON Pools + Guide Links](https://github.com/Lolliedieb/lolMiner-releases/wiki/TON-Pools---Guide-link)
 * [Dual Mining from 1.32](https://github.com/Lolliedieb/lolMiner-releases/wiki/Dual-Mining-from-1.32)
 * [Dual Mining & Splitting modes until 1.31](https://github.com/Lolliedieb/lolMiner-releases/wiki/Dual-Mining-&-Splitting-modes-(English_until_1.31))
 * [3060 Booster](https://github.com/Lolliedieb/lolMiner-releases/wiki/3060-Booster) 
