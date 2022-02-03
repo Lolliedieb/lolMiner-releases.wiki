@@ -3,6 +3,14 @@ The algorithm ETHASH/ETCHASH/UBQHASH are memory dependence, and the algorithm TO
 A good basis to start it is to use our actual OC Profile for Ethash, for Nvidia and AMD.
 ## **Remember increase Core will increase Watts, check that your PSU is prepared.**
 
+If you want to increase your TON Speed, you just need to increase the Core of the GPUs, we can see in the next photo a 3070 example how Speed of TON increase according to the increase of the Core of the GPU. ETH remaings the same speed but TON increases.
+
+![Core Increase](https://i.ibb.co/tX4PkPY/Core-Increase.jpg)
+
+3070 Core 660 gives = 542Mhs in TON
+3070 Core 975 gives = 945Mhs in TON
+
+
 Nvidia 
 | GPU           | Core  |
 | ------------- | -------------|
