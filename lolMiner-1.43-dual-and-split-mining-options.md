@@ -27,6 +27,7 @@ In this mode the miner will split the speed of the GPUs to two connections witho
 Use --dualmode SPLIT-D to activate this mode, where D is a floating point number indicating the % of hash rate that should go to the 2nd connection. 
 
 For example --dualmode SPLIT-30.5 will put 69.5%  of the total mining speed to the first and 30.5% of the total mining speed to the 2nd connection. 
+
 ![SPLITD](https://i.ibb.co/VL183WW/splitd.jpg)
 
 ## Sequential Mining Eth/Etc or Ubiq + ZIL
