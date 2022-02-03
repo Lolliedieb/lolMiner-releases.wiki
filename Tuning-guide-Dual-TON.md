@@ -10,8 +10,7 @@ If you want to increase your TON Speed, you just need to increase the Core of th
 * 3070 Core 765 Mhz gives = 658Mhs in TON meanwhile ETH is the same
 * 3070 Core 975 Mhz gives = 945Mhs in TON meanwhile ETH is the same
 
-
-Nvidia 
+### Nvidia
 | GPU           | Core  |
 | ------------- | -------------|
 | 1660 Super    | 1050 - 1560 |
@@ -39,7 +38,7 @@ Memory use your actual ETH/ETC/UBQH Values
 
 Power Limit is very important, we shouldn't limited or at least put a higher value that Core working doesn't get that value. Why? because with the LHR we will get locks in the LHR detection. Also, in normal GPUs it could complete reduce the the TON efficiency. It is better to reduce the Core that to limit by the Power Limit.
 
-AMD 
+### AMD
 | GPU           | Core  |
 | ------------- | -------------|
 | 470           | 1100 - 1300 |
@@ -63,3 +62,4 @@ Memory use your actual ETH/ETC/UBQH Values
 Core Voltage, remember to increase it if you increase your Core Value. If you don't do it GPUs will crash.
 
 **Remember, each change of a Core Value, need to restart the miner to see the effect.**
+
