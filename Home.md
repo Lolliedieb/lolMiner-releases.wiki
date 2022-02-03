@@ -3,7 +3,7 @@
 * [lolMiner 1.25 Extra Parameters](https://github.com/Lolliedieb/lolMiner-releases/wiki/lolMiner-1.25---Extra-Parameters-(English)) 
 * [TON Pools + Guide Links](https://github.com/Lolliedieb/lolMiner-releases/wiki/TON-Pools---Guide-link)
 * [Dual & Split mining options from 1.43](https://github.com/Lolliedieb/lolMiner-releases/wiki/lolMiner-1.43-dual-and-split-mining-options)
-* [Example to configura Dual Mining ETH/ETC/UBQH + TON](https://github.com/Lolliedieb/lolMiner-releases/wiki/Example-to-configure-Dual-Mining-ETH-ETC-UBQHASH-TON)
+* [Guide to configura Dual Mining ETH/ETC/UBQH + TON](https://github.com/Lolliedieb/lolMiner-releases/wiki/Example-to-configure-Dual-Mining-ETH-ETC-UBQHASH-TON)
 * [3060 Booster](https://github.com/Lolliedieb/lolMiner-releases/wiki/3060-Booster) 
 * [Nvidia Mode Switch & LHR Semi Unlock](https://github.com/Lolliedieb/lolMiner-releases/wiki/Nvidia-Mode-Switch-&-LHR-Semi-Unlock)
 * [Fix Clock for Nvidia by OS](https://github.com/Lolliedieb/lolMiner-releases/wiki/Fix-Clock-Nvidia-for-Cuda-by-OS-(English))
@@ -20,6 +20,7 @@ Many thanks for using lolMiner
 * [lolMiner 1.25 Parámetros Extra ](https://github.com/Lolliedieb/lolMiner-releases/wiki/lolMiner-1.25--Par%C3%A1metros-Extra-(Espa%C3%B1ol))
 * [TON Pools + Guia Links](https://github.com/Lolliedieb/lolMiner-releases/wiki/TON-Pools---Guia-link)
 * [Modo dual & modo split 1.43](https://github.com/Lolliedieb/lolMiner-releases/wiki/lolMiner-1.43-Opciones-de-Mineria-Dual-y-en-Split)
+* [Guía para configurar Dual Mining ETH/ETC/UBQH + TON](https://github.com/Lolliedieb/lolMiner-releases/wiki/Guia-configurar-Dual-Mining-ETH-ETC-UBQHASH-TON)
 * [3060 Booster](https://github.com/Lolliedieb/lolMiner-releases/wiki/3060-Booster) 
 * [Nvidia Mode Switch & LHR Semi Unlock](https://github.com/Lolliedieb/lolMiner-releases/wiki/Nvidia-Mode-Switch-&-LHR-Semi-Unlock-(Espa%C3%B1ol))
 * [Fix Clock para Nvidia por OS](https://github.com/Lolliedieb/lolMiner-releases/wiki/Fix-Clock-Nvidia-para-Cuda-por-OS-(Espa%C3%B1ol))
@@ -28,4 +29,5 @@ Many thanks for using lolMiner
 * [FAQ - Errores comunes](https://github.com/Lolliedieb/lolMiner-releases/wiki/FAQ---Errores-comunes)
 
 Muchas gracias por usar lolMiner
+
 
