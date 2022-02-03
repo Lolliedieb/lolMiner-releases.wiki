@@ -7,8 +7,8 @@ If you want to increase your TON Speed, you just need to increase the Core of th
 
 ![Core Increase](https://i.ibb.co/tX4PkPY/Core-Increase.jpg)
 
-3070 Core 660 gives = 542Mhs in TON
-3070 Core 975 gives = 945Mhs in TON
+* 3070 Core 765 Mhz gives = 658Mhs in TON meanwhile ETH is the same
+* 3070 Core 975 Mhz gives = 945Mhs in TON meanwhile ETH is the same
 
 
 Nvidia 
