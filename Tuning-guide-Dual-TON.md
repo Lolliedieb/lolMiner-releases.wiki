@@ -61,5 +61,28 @@ If you want to increase your TON Speed, you just need to increase the Core of th
 
 **Core Voltage**, remember to increase it if you increase your Core Value. If you don't do it GPUs will crash.
 
+## --maxdualimpact
+To limit the impact of dual mining to the hashrate of the primary algrorithm, we have to use the parameter --maxdualimpact. Can be a comma separated list of values, * can be used to skip over a card (what means using its default)
+
+| GPU           | Default  |
+| ------------- | -------------|
+| Ampere        | 0.5 |
+| Turing        | 4.0 |
+| Polaris       | 3.0 |
+| Navi          | 0.75 |
+| Big Navi      | 0.75 |
+
+If you increase the value, it will make less TON and more ETH, that values are quite a sweet post
+
+* Reducing in Ampere to values like 0.1 will reduce TON and also Watts
+* Reducing in Turing will be a bottleneck for TON. 
+* Navi and Big Navi sometimes are not affected for these changes
+
+* --maxdualimpact 0,*,5,0.5 :
+0. GPU value 0, nearly no TON Mining
+1. GPU value default
+2. GPU value 5
+3. GPU value 0.5
+
 **Remember, each change of a Core Value, need to restart the miner to see the effect.**
 
