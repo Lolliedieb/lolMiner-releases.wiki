@@ -14,15 +14,15 @@ Just configure your normal ETH/ETC/UBQHASH flightsheet/profile/wallet and go to:
 
 ![MinerSetup](https://i.ibb.co/34835Bv/Hive-OSSetup.jpg)
 
-![Extra Arguments](https://i.ibb.co/DDFv1Qs/Hive-OSExtra-Arguments.jpg)
+![Extra Arguments]([url=https://ibb.co/wLnzcwP][img]https://i.ibb.co/sPTVW6N/TONDUAL.jpg[/img][/url]
 
-There we should add for:
+Select TONDUAL then you should fill:
 * Tonwhales.com
-_--dualmode TONDUAL --dualpool https://pool.services.tonwhales.com --dualuser Your_Ton_Wallet_
+_Pool : https://pool.services.tonwhales.com  Wallet: Your_Ton_Wallet_
 * Ton-pool.com
-_ -- dualmode TONDUAL --dualpool https://next.ton-pool.com --dualuser Your_Ton_Wallet_
+_Pool : https://next.ton-pool.com Wallet: Your_Ton_Wallet_
 * Toncoinpool.io
-_--dualmode TONDUAL --dualpool wss://pplns.toncoinpool.io/stratum --dualuser Your_Ton_Wallet_
+_Pool : wss://pplns.toncoinpool.io/stratum Wallet: Your_Ton_Wallet_
 
 **MMPOS:** Go to Miner Profiles , manage Profile and Advanced and select the Secondary Coin, and in arguments:
 
