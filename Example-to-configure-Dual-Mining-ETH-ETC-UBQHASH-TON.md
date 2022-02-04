@@ -31,11 +31,11 @@ _Pool : wss://pplns.toncoinpool.io/stratum Wallet: Your_Ton_Wallet_
 ![mmpOS Manage Advanced](https://i.ibb.co/80DnCz2/MMPOSManage-Advanced.jpg)
 
 * Tonwhales.com
-_--algo ETHASH --pool %pool_server%:%pool_port% --user %user% --apiport %api_port% --worker %rig_name% --log off --dualmode DUALTON --dualpool https://pool.services.tonwhales.com --dualuser Your_Ton_Wallet_
+_--algo ETHASH --pool %pool_server%:%pool_port% --user %user% --apiport %api_port% --worker %rig_name% --log off --dualmode TONDUAL --dualpool https://pool.services.tonwhales.com --dualuser Your_Ton_Wallet_
 * Ton-pool.com
-_--algo ETHASH --pool %pool_server%:%pool_port% --user %user% --apiport %api_port% --worker %rig_name% --log off --dualmode DUALTON --dualpool https://next.ton-pool.com --dualuser Your_Ton_Wallet_
+_--algo ETHASH --pool %pool_server%:%pool_port% --user %user% --apiport %api_port% --worker %rig_name% --log off --dualmode TONDUAL --dualpool https://next.ton-pool.com --dualuser Your_Ton_Wallet_
 * Toncoinpool.io
-_--algo ETHASH --pool %pool_server%:%pool_port% --user %user% --apiport %api_port% --worker %rig_name% --log off --dualmode DUALTON --dualpool wss://pplns.toncoinpool.io/stratum --dualuser Your_Ton_Wallet_
+_--algo ETHASH --pool %pool_server%:%pool_port% --user %user% --apiport %api_port% --worker %rig_name% --log off --dualmode TONDUAL --dualpool wss://pplns.toncoinpool.io/stratum --dualuser Your_Ton_Wallet_
 
 ![Results](https://i.ibb.co/QmhvxWc/MMPOSResult.jpg)
 
