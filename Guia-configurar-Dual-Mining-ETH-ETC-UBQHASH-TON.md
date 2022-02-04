@@ -12,15 +12,15 @@ Sólo tienes que configurar tu hoja de vuelo/perfil/cartera/monedero normal de E
 
 ![MinerSetup](https://i.ibb.co/34835Bv/Hive-OSSetup.jpg)
 
-![Extra Arguments](https://i.ibb.co/DDFv1Qs/Hive-OSExtra-Arguments.jpg)
+![Extra Arguments](https://i.ibb.co/sPTVW6N/TONDUAL.jpg)
 
-Ahí debemos añadir:
+Seleccionamos TONDUAL Ahí debemos añadir:
 * Tonwhales.com
-_--dualmode TONDUAL --dualpool https://pool.services.tonwhales.com --dualuser Tu_Ton_Wallet_
+_Pool : https://pool.services.tonwhales.com  Wallet: Tu_Ton_Wallet_
 * Ton-pool.com
-_ -- dualmode TONDUAL --dualpool https://next.ton-pool.com --dualuser Tu_Ton_Wallet_
+_Pool : https://next.ton-pool.com Wallet: Tu_Ton_Wallet_
 * Toncoinpool.io
-_--dualmode TONDUAL --dualpool wss://pplns.toncoinpool.io/stratum --dualuser Tu_Ton_Wallet_
+_Pool : wss://pplns.toncoinpool.io/stratum Wallet: Tu_Ton_Wallet_
 
 **MMPOS:** Go to Miner Profiles , Gestionar Perfiles y Avanzado y seleccionar Segunda Moneda, y los argumentos:
 
