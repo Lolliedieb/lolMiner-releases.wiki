@@ -14,7 +14,7 @@ Just configure your normal ETH/ETC/UBQHASH flightsheet/profile/wallet and go to:
 
 ![MinerSetup](https://i.ibb.co/34835Bv/Hive-OSSetup.jpg)
 
-![Extra Arguments]([url=https://ibb.co/wLnzcwP][img]https://i.ibb.co/sPTVW6N/TONDUAL.jpg[/img][/url]
+![Extra Arguments](https://i.ibb.co/sPTVW6N/TONDUAL.jpg)
 
 Select TONDUAL then you should fill:
 * Tonwhales.com
