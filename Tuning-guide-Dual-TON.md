@@ -72,7 +72,7 @@ To limit the impact of dual mining to the hashrate of the primary algrorithm, we
 | Navi          | 0.75 |
 | Big Navi      | 0.75 |
 
-If you increase the value, it will make less TON and more ETH, that values are quite a sweet post
+If you increase the value, it will make more TON and less ETH, that values are quite a sweet post
 
 * Reducing in Ampere to values like 0.1 will reduce TON and also Watts
 * Reducing in Turing will be a bottleneck for TON. 
