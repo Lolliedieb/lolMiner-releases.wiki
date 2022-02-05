@@ -48,7 +48,7 @@ There we should add for:
 * Tonwhales.com
 _--dualmode TONDUAL --dualpool https://pool.services.tonwhales.com --dualuser Your_Ton_Wallet_
 * Ton-pool.com
-_ -- dualmode TONDUAL --dualpool https://next.ton-pool.com --dualuser Your_Ton_Wallet_
+_ --dualmode TONDUAL --dualpool https://next.ton-pool.com --dualuser Your_Ton_Wallet_
 * Toncoinpool.io
 _--dualmode TONDUAL --dualpool wss://pplns.toncoinpool.io/stratum --dualuser Your_Ton_Wallet_
 
