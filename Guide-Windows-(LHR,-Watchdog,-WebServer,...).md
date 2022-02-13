@@ -29,5 +29,6 @@ We include a bat file, with an autowatchdog, in case Mhs go to 0 Mhs after a max
 ### WebServer Stats:
 We have auch include in the bat file the launch of the Webserver Stats. It reads the API of the miner to show it. It also auto refresh each 30seconds.
 
-[Miner_Bat_File_Watchdog_WebServer.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8056360/Miner_Bat_File_Watchdog_WebServer.zip)
+
+[Miner_Bat_File_Watchdog_WebServer.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8056604/Miner_Bat_File_Watchdog_WebServer.zip)
 
