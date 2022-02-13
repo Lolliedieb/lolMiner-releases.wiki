@@ -1,6 +1,6 @@
 
-[Miner_Bat_File_Watchdog_WebServer.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8056356/Miner_Bat_File_Watchdog_WebServer.zip)
-After several people asking about it let's try to put the basis for the correct mining with LHR. That applies to ETH LHR and also to ETH + TON.
+### LHR : Correct mining with LHR
+That applies to ETH LHR and also to ETH + TON.
 
 * Use always NVidia Driver **472.12**, that are the best drivers, at the ones with more margin for the LHR
 * Use MSI Afterburner or similar to adjust Memory, FAN and Power Limit, remember to put **PL to 100%** or each time Power Limit is touch it could end in a LHR lock
@@ -22,7 +22,12 @@ In this case he use MSI for the Lock Core.
 More Tips & Tricks: 
 * Be sure with GDDR6X that you don't reach to Thermal Throlling with the memory, you can check that easy with GPU-Z or HWInfo64
 * How to load MSI AfterBurner Profile directly from the bat file, just including : C:\Program Files (x86)\MSI Afterburner\MSIAfterburner.exe -Profile1
-* We also include in this file a bat file, with an autowatchdog, in case Mhs go to 0 Mhs, and also WebServer to check the stats of lolMiner.
+
+### Watchdog:
+We include a bat file, with an autowatchdog, in case Mhs go to 0 Mhs after a maximal of 60seconds, miner will stop and restarted
+
+### WebServer Stats:
+We have auch include in the bat file the launch of the Webserver Stats. It reads the API of the miner to show it. It also auto refresh each 30seconds.
 
 [Miner_Bat_File_Watchdog_WebServer.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8056360/Miner_Bat_File_Watchdog_WebServer.zip)
 
