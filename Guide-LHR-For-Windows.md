@@ -24,3 +24,5 @@ More Tips & Tricks:
 * How to load MSI AfterBurner Profile directly from the bat file, just including : C:\Program Files (x86)\MSI Afterburner\MSIAfterburner.exe -Profile1
 * We also include in this file a bat file, with an autowatchdog, in case Mhs go to 0 Mhs, and also WebServer to check the stats of lolMiner.
 
+[Miner_Bat_File_Watchdog_WebServer.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8056360/Miner_Bat_File_Watchdog_WebServer.zip)
+
