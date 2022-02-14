@@ -28,14 +28,9 @@ _Pool : wss://pplns.toncoinpool.io/stratum Wallet: Your_Ton_Wallet_
 
 ![mmpOS Manage](https://i.ibb.co/KyG5JKj/MMPOSManage.jpg)
 
-![mmpOS Manage Advanced](https://i.ibb.co/80DnCz2/MMPOSManage-Advanced.jpg)
+![image](https://user-images.githubusercontent.com/38668405/153864949-1a90cfd2-9e86-47e3-8277-cb48687d5e54.png)
 
-* Tonwhales.com
-_--algo ETHASH --pool %pool_server%:%pool_port% --user %user% --apiport %api_port% --worker %rig_name% --log off --dualmode TONDUAL --dualpool https://pool.services.tonwhales.com --dualuser Your_Ton_Wallet_
-* Ton-pool.com
-_--algo ETHASH --pool %pool_server%:%pool_port% --user %user% --apiport %api_port% --worker %rig_name% --log off --dualmode TONDUAL --dualpool https://next.ton-pool.com --dualuser Your_Ton_Wallet_
-* Toncoinpool.io
-_--algo ETHASH --pool %pool_server%:%pool_port% --user %user% --apiport %api_port% --worker %rig_name% --log off --dualmode TONDUAL --dualpool wss://pplns.toncoinpool.io/stratum --dualuser Your_Ton_Wallet_
+_--algo ETHASH %pool_protocol% --pool %pool_server%:%pool_port% --user %user% --pass %password% %custom_trm_lol_worker% --dagdelay 4 --dualmode TONDUAL --dualpool %pool_server:TONCOIN%:%pool_port:TONCOIN% --dualuser %wallet_address:TONCOIN% --dualworker %rig_name%%miner_id% --apiport %api_port% --log off_
 
 ![Results](https://i.ibb.co/QmhvxWc/MMPOSResult.jpg)
 
