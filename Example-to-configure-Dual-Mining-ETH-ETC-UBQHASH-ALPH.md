@@ -29,13 +29,4 @@ We use Placeholders to have it all automatic:
 
 ![image](https://user-images.githubusercontent.com/38668405/154079414-38c1419c-e9bc-4e9b-ab96-b06aee9f5ab4.png)
 
-`--algo ETHASH 
---pool %pool_server%:%pool_port%
---user %user%
---pass %password%
---apiport %api_port%
---log off
---dualmode ALEPHDUAL
---dualpool   %pool_server:ALPH%:%pool_port:ALPH%
---dualuser %user:ALPH%
---dualworker %rig_name%`
+`--algo ETHASH --pool %pool_server%:%pool_port% --user %user% --pass %password% --apiport %api_port% --log off --dualmode ALEPHDUAL --dualpool %pool_server:ALPH%:%pool_port:ALPH% --dualuser %user:ALPH% --dualworker %rig_name%`
