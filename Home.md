@@ -23,6 +23,7 @@ Many thanks for using lolMiner
 * [lolMiner 1.25 Parámetros Extra ](https://github.com/Lolliedieb/lolMiner-releases/wiki/lolMiner-1.25--Par%C3%A1metros-Extra-(Espa%C3%B1ol))
 * [TON Pools + Guia Links](https://github.com/Lolliedieb/lolMiner-releases/wiki/TON-Pools---Guia-link)
 * [Modo dual & modo split 1.43](https://github.com/Lolliedieb/lolMiner-releases/wiki/lolMiner-1.43-Opciones-de-Mineria-Dual-y-en-Split)
+* [Guía para configurar Dual Mining ETH/ETC/UBQH + ALPH](https://github.com/Lolliedieb/lolMiner-releases/wiki/Gu%C3%ADa-para-configurar-Dual-Mining-ETH-ETC-UBQH---ALPH)
 * [Guía para configurar Dual Mining ETH/ETC/UBQH + TON](https://github.com/Lolliedieb/lolMiner-releases/wiki/Guia-configurar-Dual-Mining-ETH-ETC-UBQHASH-TON)
 * [Guide Tuning Dual Mining ETH/ETC/UBQH + TON/ALPH](https://github.com/Lolliedieb/lolMiner-releases/wiki/Tuning-guide-Dual)
 * [3060 Booster](https://github.com/Lolliedieb/lolMiner-releases/wiki/3060-Booster) 
