@@ -20,6 +20,12 @@ _--dualmode ALEPHDUAL --dualpool pool.eu.woolypooly.com:3106 --dualworker %WORKE
 _--dualmode ALEPHDUAL --dualpool eu.pool.metapool.tech:20032 --dualworker %WORKER_NAME% --dualuser yourwallethere_
 * alephium-pool.com:
 _--dualmode ALEPHDUAL --dualpool detect-my-region.alephium-pool.com:20032 --dualworker %WORKER_NAME% --dualuser yourwallethere_
+* enigmapool.com:
+_--dualmode ALEPHDUAL --dualpool amsterdam.stratum.enigmapool.com:5002 --dualworker %WORKER_NAME% --dualuser yourwallethere_
+* alph.coinhunters.space:
+_--dualmode ALEPHDUAL --dualpool 77.232.42.121:20032 --dualworker %WORKER_NAME% --dualuser yourwallethere_
+
+
 
 ![image](https://user-images.githubusercontent.com/38668405/154075517-6fdd2f54-9673-414f-8c4b-aadd97ff2e5d.png)
 
@@ -49,3 +55,7 @@ _--dualmode ALEPHDUAL --dualpool pool.eu.woolypooly.com:3106  --dualuser yourwal
 _--dualmode ALEPHDUAL --dualpool eu.pool.metapool.tech:20032  --dualuser yourwallethere_
 * alephium-pool.com:
 _--dualmode ALEPHDUAL --dualpool detect-my-region.alephium-pool.com:20032 --dualuser yourwallethere_
+* enigmapool.com:
+_--dualmode ALEPHDUAL --dualpool amsterdam.stratum.enigmapool.com:5002 --dualuser yourwallethere_
+* alph.coinhunters.space:
+_--dualmode ALEPHDUAL --dualpool 77.232.42.121:20032 --dualuser yourwallethere_
