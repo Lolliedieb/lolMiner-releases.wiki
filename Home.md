@@ -4,6 +4,7 @@
 * [TON Pools + Guide Links](https://github.com/Lolliedieb/lolMiner-releases/wiki/TON-Pools---Guide-link)
 * [Dual & Split mining options from 1.43](https://github.com/Lolliedieb/lolMiner-releases/wiki/lolMiner-1.43-dual-and-split-mining-options)
 * [Guide to configure Dual Mining ETH/ETC/UBQH + TON](https://github.com/Lolliedieb/lolMiner-releases/wiki/Example-to-configure-Dual-Mining-ETH-ETC-UBQHASH-TON)
+* [Guide to configure Dual Mining ETH/ETC/UBQH + ALPH](https://github.com/Lolliedieb/lolMiner-releases/wiki/Example-to-configure-Dual-Mining-ETH-ETC-UBQHASH-ALPH)
 * [Guide Tuning Dual Mining ETH/ETC/UBQH + TON](https://github.com/Lolliedieb/lolMiner-releases/wiki/Tuning-guide-Dual-TON)
 * [3060 Booster](https://github.com/Lolliedieb/lolMiner-releases/wiki/3060-Booster) 
 * [Nvidia Mode Switch & LHR Semi Unlock](https://github.com/Lolliedieb/lolMiner-releases/wiki/Nvidia-Mode-Switch-&-LHR-Semi-Unlock)
