@@ -1,6 +1,6 @@
 That guide will show how to mine real dual mining. We are talking how to mine ETH/ETC/UBQHASH and ALPH(Alephium) at the same time.
 
-First of all you need minimum lolMiner 1.45 and we need that the Linux OS has updated his interface to show the dual mining configuration. 
+First of all you need minimum lolMiner 1.45 and we need that the Linux OS has updated his interface to show the dual mining configuration for HiveOS, MMPOS and RaveOS.
 
 We should also considered that our PSU is able to support some extra Watts.
 
