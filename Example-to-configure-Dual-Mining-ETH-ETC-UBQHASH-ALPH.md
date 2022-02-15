@@ -18,6 +18,8 @@ _--dualmode ALEPHDUAL --dualpool de.alephium.herominers.com:1199 --dualworker %W
 _--dualmode ALEPHDUAL --dualpool pool.eu.woolypooly.com:3106 --dualworker %WORKER_NAME% --dualuser yourwallethere_
 * Metapool.tech:
 _--dualmode ALEPHDUAL --dualpool eu.pool.metapool.tech:20032 --dualworker %WORKER_NAME% --dualuser yourwallethere_
+* alephium-pool.com:
+_--dualmode ALEPHDUAL --dualpool detect-my-region.alephium-pool.com:20032 --dualworker %WORKER_NAME% --dualuser yourwallethere_
 
 ![image](https://user-images.githubusercontent.com/38668405/154075517-6fdd2f54-9673-414f-8c4b-aadd97ff2e5d.png)
 
@@ -45,3 +47,5 @@ _--dualmode ALEPHDUAL --dualpool de.alephium.herominers.com:1199 --dualuser your
 _--dualmode ALEPHDUAL --dualpool pool.eu.woolypooly.com:3106  --dualuser yourwallethere_
 * Metapool.tech:
 _--dualmode ALEPHDUAL --dualpool eu.pool.metapool.tech:20032  --dualuser yourwallethere_
+* alephium-pool.com:
+_--dualmode ALEPHDUAL --dualpool detect-my-region.alephium-pool.com:20032 --dualuser yourwallethere_
