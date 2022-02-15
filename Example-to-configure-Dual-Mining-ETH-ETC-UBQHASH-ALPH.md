@@ -21,3 +21,21 @@ _--dualmode ALEPHDUAL --dualpool eu.pool.metapool.tech:20032 --dualworker %WORKE
 
 ![image](https://user-images.githubusercontent.com/38668405/154075517-6fdd2f54-9673-414f-8c4b-aadd97ff2e5d.png)
 
+**MMPOS:** Go to Miner Profiles , manage Profile and Advanced and select the Secondary Coin, and in arguments:
+![image](https://user-images.githubusercontent.com/38668405/154078424-216c1eee-94e3-431e-97a0-3ab0aec0603a.png)
+![image](https://user-images.githubusercontent.com/38668405/154078576-face2dc6-fbd0-4a9d-a934-05c9d07bc7fa.png)
+
+We use Placeholders to have it all automatic:
+
+![image](https://user-images.githubusercontent.com/38668405/154079414-38c1419c-e9bc-4e9b-ab96-b06aee9f5ab4.png)
+
+`--algo ETHASH 
+--pool %pool_server%:%pool_port%
+--user %user%
+--pass %password%
+--apiport %api_port%
+--log off
+--dualmode ALEPHDUAL
+--dualpool   %pool_server:ALPH%:%pool_port:ALPH%
+--dualuser %user:ALPH%
+--dualworker %rig_name%`
