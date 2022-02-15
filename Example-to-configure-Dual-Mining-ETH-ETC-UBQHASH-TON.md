@@ -30,7 +30,7 @@ _Pool : wss://pplns.toncoinpool.io/stratum Wallet: Your_Ton_Wallet_
 
 ![image](https://user-images.githubusercontent.com/38668405/153864949-1a90cfd2-9e86-47e3-8277-cb48687d5e54.png)
 
-_--algo ETHASH %pool_protocol% --pool %pool_server%:%pool_port% --user %user% --pass %password% %custom_trm_lol_worker% --dagdelay 4 --dualmode TONDUAL --dualpool %pool_server:TONCOIN%:%pool_port:TONCOIN% --dualuser %wallet_address:TONCOIN% --dualworker %rig_name%%miner_id% --apiport %api_port% --log off_
+_--algo ETHASH %pool_protocol% --pool %pool_server%:%pool_port% --user %user% --pass %password% %custom_trm_lol_worker% --dualmode TONDUAL --dualpool %pool_server:TONCOIN%:%pool_port:TONCOIN% --dualuser %wallet_address:TONCOIN% --dualworker %rig_name%%miner_id% --apiport %api_port% --log off_
 
 ![Results](https://i.ibb.co/QmhvxWc/MMPOSResult.jpg)
 
