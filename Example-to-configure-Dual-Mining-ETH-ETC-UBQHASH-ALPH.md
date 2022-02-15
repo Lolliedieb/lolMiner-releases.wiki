@@ -12,11 +12,11 @@ Just configure your normal ETH/ETC/UBQHASH flightsheet/profile/wallet and go to:
 
 ![image](https://user-images.githubusercontent.com/38668405/154074017-2aee42bf-53de-4e41-bf71-dbea7d7908f8.png)
 
-* Herominers.com
+* Herominers.com:
 _--dualmode ALEPHDUAL --dualpool de.alephium.herominers.com:1199 --dualworker %WORKER_NAME% --dualuser yourwallethere_
-* Woolypooly.com
+* Woolypooly.com:
 _--dualmode ALEPHDUAL --dualpool pool.eu.woolypooly.com:3106 --dualworker %WORKER_NAME% --dualuser yourwallethere_
-* Metapool.tech
+* Metapool.tech:
 _--dualmode ALEPHDUAL --dualpool eu.pool.metapool.tech:20032 --dualworker %WORKER_NAME% --dualuser yourwallethere_
 
 ![image](https://user-images.githubusercontent.com/38668405/154075517-6fdd2f54-9673-414f-8c4b-aadd97ff2e5d.png)
@@ -30,4 +30,19 @@ We use Placeholders to have it all automatic:
 ![image](https://user-images.githubusercontent.com/38668405/154081092-ecce51fe-470b-4968-ad57-914432af055f.png)
 
 
-`--algo ETHASH --pool %pool_server%:%pool_port% --user %user% --pass %password% --apiport %api_port% --log off --dualmode ALEPHDUAL --dualpool %pool_server:ALPH%:%pool_port:ALPH% --dualuser %user:ALPH% --dualworker %rig_name%`
+`--algo ETHASH --pool %pool_server%:%pool_port% --user %user% --pass %password% —worker %rig_name%miner_id% --dualmode ALEPHDUAL --dualpool %pool_server:ALPH%:%pool_port:ALPH% --dualuser %user:ALPH% --dualworker %rig_name%%miner_id% --apiport %api_port% --log off`
+
+**RaveOS:** Just select our pool in our wallet and click in the pencil of lolMiner 1.45
+
+![image](https://user-images.githubusercontent.com/38668405/154083489-ba2e51f0-acc1-4e9e-9ddc-ac323d069375.png)
+
+There we should add for:
+
+![image](https://user-images.githubusercontent.com/38668405/154084123-80f75a73-1ec3-4d52-afdb-08706df0b363.png)
+
+* Herominers.com:
+_--dualmode ALEPHDUAL --dualpool de.alephium.herominers.com:1199 --dualuser yourwallethere_
+* Woolypooly.com:
+_--dualmode ALEPHDUAL --dualpool pool.eu.woolypooly.com:3106  --dualuser yourwallethere_
+* Metapool.tech:
+_--dualmode ALEPHDUAL --dualpool eu.pool.metapool.tech:20032  --dualuser yourwallethere_
