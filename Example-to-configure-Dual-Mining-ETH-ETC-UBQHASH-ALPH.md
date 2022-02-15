@@ -27,10 +27,9 @@ _--dualmode ALEPHDUAL --dualpool eu.pool.metapool.tech:20032 --dualworker %WORKE
 
 We use Placeholders to have it all automatic:
 
-![image](https://user-images.githubusercontent.com/38668405/154081092-ecce51fe-470b-4968-ad57-914432af055f.png)
+![image](https://user-images.githubusercontent.com/38668405/154087565-85d439f2-dd69-40ba-bbde-aa65669e3cd6.png)
 
-
-`--algo ETHASH --pool %pool_server%:%pool_port% --user %user% --pass %password% --worker %rig_name%miner_id% --dualmode ALEPHDUAL --dualpool %pool_server:ALPH%:%pool_port:ALPH% --dualuser %user:ALPH% --dualworker %rig_name%%miner_id% --apiport %api_port% --log off`
+`--algo ETHASH --pool %pool_server%:%pool_port% --user %user% --pass %password% --worker %rig_name%%miner_id% --dualmode ALEPHDUAL --dualpool %pool_server:ALPH%:%pool_port:ALPH% --dualuser %user:ALPH% --dualworker %rig_name%%miner_id% --apiport %api_port% --log off`
 
 **RaveOS:** Just select our pool in our wallet and click in the pencil of lolMiner 1.45
 
