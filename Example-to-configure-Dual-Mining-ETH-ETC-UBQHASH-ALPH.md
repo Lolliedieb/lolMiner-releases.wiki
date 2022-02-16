@@ -1,12 +1,19 @@
 That guide will show how to mine real dual mining. We are talking how to mine ETH/ETC/UBQHASH and ALPH(Alephium) at the same time.
 
-First of all you need minimum lolMiner 1.45 and we need that the Linux OS has updated his interface to show the dual mining configuration for HiveOS, MMPOS and RaveOS.
+First of all you need minimum lolMiner 1.45 and we need that the Linux OS has updated his interface to show the dual mining configuration for :
+
+* **HiveOS**
+* **MMMPOS**
+* **RaveOS**
+
 
 We should also considered that our PSU is able to support some extra Watts.
 
 Here is what we will get after configuring it.
 
 Just configure your normal ETH/ETC/UBQHASH flightsheet/profile/wallet and go to:
+
+***
 
 **HiveOS:** Enter in Setup Miner Config and write in Extra config arguments.
 
@@ -25,11 +32,14 @@ _--dualmode ALEPHDUAL --dualpool amsterdam.stratum.enigmapool.com:5002 --dualwor
 * alph.coinhunters.space:
 _--dualmode ALEPHDUAL --dualpool 77.232.42.121:20032 --dualworker %WORKER_NAME% --dualuser yourwallethere_
 
-
-
 ![image](https://user-images.githubusercontent.com/38668405/154075517-6fdd2f54-9673-414f-8c4b-aadd97ff2e5d.png)
 
+***
+
 **MMPOS:** Go to Miner Profiles , manage Profile and Advanced and select the Secondary Coin, and in arguments:
+
+[Video Guide](https://youtu.be/dqFk51VWOm4)
+
 ![image](https://user-images.githubusercontent.com/38668405/154078424-216c1eee-94e3-431e-97a0-3ab0aec0603a.png)
 ![image](https://user-images.githubusercontent.com/38668405/154078576-face2dc6-fbd0-4a9d-a934-05c9d07bc7fa.png)
 
@@ -38,6 +48,8 @@ We use Placeholders to have it all automatic:
 ![image](https://user-images.githubusercontent.com/38668405/154087565-85d439f2-dd69-40ba-bbde-aa65669e3cd6.png)
 
 `--algo ETHASH --pool %pool_server%:%pool_port% --user %user% --pass %password% --worker %rig_name%%miner_id% --dualmode ALEPHDUAL --dualpool %pool_server:ALPH%:%pool_port:ALPH% --dualuser %user:ALPH% --dualworker %rig_name%%miner_id% --apiport %api_port% --log off`
+
+***
 
 **RaveOS:** Just select our pool in our wallet and click in the pencil of lolMiner 1.45
 
