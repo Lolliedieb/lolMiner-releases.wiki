@@ -24,11 +24,10 @@ More Tips & Tricks:
 * How to load MSI AfterBurner Profile directly from the bat file, just including : C:\Program Files (x86)\MSI Afterburner\MSIAfterburner.exe -Profile1
 
 ### Watchdog:
-We include a bat file, with an autowatchdog, in case Mhs go to 0 Mhs after a maximal of 60seconds, miner will stop and restarted
+We include a bat file, with an autowatchdog, in case Mhs go to 0 Mhs after a maximal of 60seconds, miner will stop and restarted.
 
 ### WebServer Stats:
-We have auch include in the bat file the launch of the Webserver Stats. It reads the API of the miner to show it. It also auto refresh each 30seconds.
+We include also the parameter --apiport 44444, so to see the stats you will only need a webbrowser and put `http://ip_rig:44444/gui` 
 
-
-[Miner_Bat_File_Watchdog_WebServer.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8056604/Miner_Bat_File_Watchdog_WebServer.zip)
+[mine_algo_webserver_watchdog.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8095443/mine_algo_webserver_watchdog.zip)
 
