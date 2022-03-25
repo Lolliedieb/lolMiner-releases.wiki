@@ -32,7 +32,7 @@ We should click in the new blue line that shows Hive Shell
 
 ![image](https://user-images.githubusercontent.com/38668405/160093259-e0006f3a-e729-4ce6-b094-536d3acc7fc6.png)
 
-And search in the new windows for the blue line and click on it:
+And search in the new window for the blue line and click on it:
 
 ![image](https://user-images.githubusercontent.com/38668405/160093456-3cb57420-a499-400e-becb-90cc2ac027e6.png)
 
@@ -50,5 +50,5 @@ We will need to update the image or downgrade the image from the console:
 
 Then type in the console _upgrade -b 8795-2045_ to have Nvidia Drivers 510.54
 
-In case you want to put the drivers for 3060v1 you need to downgrande and you need to type _upgrade -b 8593-1863_
+In case you want to put the drivers for 3060v1 you need to downgrade and you need to type _upgrade -b 8593-1863_
 
