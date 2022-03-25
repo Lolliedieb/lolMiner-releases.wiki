@@ -1,6 +1,6 @@
 ## English:
-* [lolMiner 1.25 Basic usage ](https://github.com/Lolliedieb/lolMiner-releases/wiki/lolMiner-1.38---Basic-usage-(English))
-* [lolMiner 1.25 Extra Parameters](https://github.com/Lolliedieb/lolMiner-releases/wiki/lolMiner-1.25---Extra-Parameters-(English)) 
+* [lolMiner Basic usage ](https://github.com/Lolliedieb/lolMiner-releases/wiki/lolMiner-Basic-usage-(English))
+* [lolMiner Extra Parameters](https://github.com/Lolliedieb/lolMiner-releases/wiki/lolMiner-Extra-Parameters-(English)) 
 * [TON Pools + Guide Links](https://github.com/Lolliedieb/lolMiner-releases/wiki/TON-Pools---Guide-link)
 * [Dual & Split mining options from 1.43](https://github.com/Lolliedieb/lolMiner-releases/wiki/lolMiner-1.43-dual-and-split-mining-options)
 * [Guide to configure Dual Mining ETH/ETC/UBQH + ALPH](https://github.com/Lolliedieb/lolMiner-releases/wiki/Example-to-configure-Dual-Mining-ETH-ETC-UBQHASH-ALPH)
