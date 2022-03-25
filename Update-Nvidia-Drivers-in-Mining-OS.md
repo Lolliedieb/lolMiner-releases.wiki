@@ -40,6 +40,15 @@ Type _nvidia-driver-update 470.103.01_ it will take time, depending on your Hard
 
 ![image](https://user-images.githubusercontent.com/38668405/160093888-0021fe26-f0bd-4a80-88e6-a45c64227d38.png)
 
+In case you want to put the drivers for 3060v1 type _nvidia-driver-update 460.39_.
+
 # RaveOS Nvidia Driver
 
+We will need to update the image or downgrade the image from the console:
+
+![image](https://user-images.githubusercontent.com/38668405/160096728-79e35320-87d0-444b-87c1-c0fdb502f4f5.png)
+
+Then type in the console _upgrade -b 8795-2045_ to have Nvidia Drivers 510.54
+
+In case you want to put the drivers for 3060v1 you need to downgrande and you need to type _upgrade -b 8593-1863_
 
