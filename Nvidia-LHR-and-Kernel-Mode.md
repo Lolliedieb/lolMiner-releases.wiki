@@ -23,12 +23,6 @@ This is the often fastest kernel when you do not apply any power limit. Gives be
 ## --mode b (default)
 This is a power saving kernel an the default. Good choice for all Non-LHR Nvidia GPUs and RTX 3060 LHR V1 on the known 470.05 beta Windows driver. Also this mode will be used in glitch mode.
 
-
-## Tuning
-The values we have chosen as parameters were taken after elaborate tests. Sadly the best config changed from rig to rig, so there is a parameter --lhrtune that takes a comma separated list of values. Negatives will relax settings, so the GPU will more likely unlock, positives will make the lock more likely, but improve performance. 
-
-If you have a card not starting unlocked, try a value of -20 as a start, lower might be needed. This is true especially when you have your card in motherboard x16 slot.  If your cards are super stable try to increase in small steps of 5. 
-
 ## Fan glitch mode for 3060v1
 For all LHR GPUs that were started with one of the LHR modes and the fan glitch gets detected, the card will leave the LHR mode to unlock the full performance of the card. In most situations the appearance of the glitch triggers a one time card crash that makes the mining OS restart the mining software. The glitch detection allows to mine in LHR mode until a glitch on one card appears. On the next restart of the software the glitches cards will then mine with LHR mode disabled while the remaining cards keep on mining in their configuration. 
 
