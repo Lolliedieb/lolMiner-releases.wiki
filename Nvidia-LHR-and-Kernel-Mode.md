@@ -1,6 +1,6 @@
 # That is recommended for version 1.47 
 
-- Mandatory to use **470.103.01 or 510.x** drivers! They have turned out to be much more stable in unlock in testing then older drivers.
+- Mandatory to use **470.103.01 or 510.x** drivers! They have turned out to be much more stable in unlock in testing then older drivers. [Guide Nvidia Drivers Update](https://github.com/Lolliedieb/lolMiner-releases/wiki/Update-Nvidia-Drivers-in-Mining-OS)
 - The miner software needs to learn certain aspects about your cards over time to optimize for the best balanced pool hash rate. The needed calibration will get better over time, but the things learned are too complex to display them or store into parameters. 
 - Therefore in automatic mode the miner might start with a slightly slower hash rate at the beginning, but will get better over time. In non-automatic mode you might see more re-calibrations during the first hour of mining then normal. If the number keeps too high after that point, lower the requested % value.
 - As a consequence: the longer you can keep it running the better - avoid frequent restarts of the software.
