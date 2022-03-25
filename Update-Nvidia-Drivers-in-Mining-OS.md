@@ -1,8 +1,10 @@
 # MMPOS Nvidia Driver
+Just go to select Remote Console or use a ssh with putty.
+
 ![image](https://user-images.githubusercontent.com/38668405/160089946-a67ed8d9-2070-4742-99e6-67e033cfff5e.png)
 
-User is _miner_
-Password by default is _mmpOS_
+* User is _miner_
+* Password by default is _mmpOS_
 
 ![image](https://user-images.githubusercontent.com/38668405/160090038-484c3419-86ae-412f-b255-52d7881b1afd.png)
 
