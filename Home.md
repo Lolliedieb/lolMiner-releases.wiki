@@ -28,6 +28,7 @@ Many thanks for using lolMiner
 * [Guía para configurar Dual Mining ETH/ETC/UBQH + TON](https://github.com/Lolliedieb/lolMiner-releases/wiki/Guia-configurar-Dual-Mining-ETH-ETC-UBQHASH-TON)
 * [Guide Tuning Dual Mining ETH/ETC/UBQH + TON/ALPH](https://github.com/Lolliedieb/lolMiner-releases/wiki/Tuning-guide-Dual)
 * [Nvidia Mode Switch & LHR Semi Unlock](https://github.com/Lolliedieb/lolMiner-releases/wiki/Nvidia-Mode-Switch-&-LHR-Semi-Unlock-(Espa%C3%B1ol))
+* [Actualizar Nvidia Drivers en Mining OS](https://github.com/Lolliedieb/lolMiner-releases/wiki/Actualizar-Nvidia-Drivers-en-Mining-OS)
 * [Fix Clock para Nvidia por OS](https://github.com/Lolliedieb/lolMiner-releases/wiki/Fix-Clock-Nvidia-para-Cuda-por-OS-(Espa%C3%B1ol))
 * [Fix Clock para Nvidia por lolMiner](https://github.com/Lolliedieb/lolMiner-releases/wiki/Fix-Clock-Nvidia-for-Cuda-por-lolMiner-(Espa%C3%B1ol))
 * [Formato estadísticas](https://github.com/Lolliedieb/lolMiner-releases/wiki/Formato-estad%C3%ADsticas-(Espa%C3%B1ol))
