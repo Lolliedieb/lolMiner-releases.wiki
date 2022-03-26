@@ -34,12 +34,19 @@ We include also the parameter --apiport 44444, so to see the stats you will only
 ### Beta Lock and Offset Core Clock/Memory Offset/Fan/ Power Limit
 
 Usage in your bat file. 
+
 --cclk (MHz Set NVIDIA Lock clock) 
+
 --occlk (MHz: 0 = default; NVIDIA offset clock) 
+
 --omclk (MHz: 0 = default; NVIDIA offset memory) 
+
 --pl (NVIDIA Set Power Limit W) 
+
 --fan  (Percentage 0 - 100: -1 = default) 
+
 --restart (all values) 
+
  
 Example: lolNvidiaOC.exe --occlk -200,-200 --omclk 800,900 --fan 75,80
 
