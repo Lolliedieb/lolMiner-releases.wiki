@@ -26,6 +26,8 @@ More Tips & Tricks:
 ### Watchdog:
 We include a bat file, with an autowatchdog, in case Mhs go to 0 Mhs after a maximal of 60seconds, miner will stop and restarted.
 
+[mine_algo_webserver_watchdog.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8095443/mine_algo_webserver_watchdog.zip)
+
 ### WebServer Stats:
 We include also the parameter --apiport 44444, so to see the stats you will only need a webbrowser and put `http://ip_rig:44444/gui` 
 
@@ -41,7 +43,6 @@ Usage in your bat file.
  
 Example: lolNvidiaOC.exe --ooclk -200,-200 --omclk 800,900 --fan 75,80
 
-[mine_algo_webserver_watchdog.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8095443/mine_algo_webserver_watchdog.zip)
 [lolNvidiaOC.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8356428/lolNvidiaOC.zip)
 
 
