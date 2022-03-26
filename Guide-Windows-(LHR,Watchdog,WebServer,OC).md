@@ -41,7 +41,7 @@ Usage in your bat file.
 --fan  (Percentage 0 - 100: -1 = default) 
 --restart (all values) 
  
-Example: lolNvidiaOC.exe --ooclk -200,-200 --omclk 800,900 --fan 75,80
+Example: lolNvidiaOC.exe --occlk -200,-200 --omclk 800,900 --fan 75,80
 
 [lolNvidiaOC.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8356428/lolNvidiaOC.zip)
 
