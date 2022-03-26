@@ -6,7 +6,7 @@
 * [Guide to configure Dual Mining ETH/ETC/UBQH + ALPH](https://github.com/Lolliedieb/lolMiner-releases/wiki/Example-to-configure-Dual-Mining-ETH-ETC-UBQHASH-ALPH)
 * [Guide to configure Dual Mining ETH/ETC/UBQH + TON](https://github.com/Lolliedieb/lolMiner-releases/wiki/Example-to-configure-Dual-Mining-ETH-ETC-UBQHASH-TON)
 * [Guide Tuning Dual Mining ETH/ETC/UBQH + TON/ALPH](https://github.com/Lolliedieb/lolMiner-releases/wiki/Tuning-guide-Dual)
-* [Guide Windows (LHR,Watchdog,WebServer,OC)](https://github.com/Lolliedieb/lolMiner-releases/wiki/Guide-Windows-(LHR,Watchdog,WebServer))
+* [Guide Windows (LHR,Watchdog,WebServer,OC)](https://github.com/Lolliedieb/lolMiner-releases/wiki/Guide-Windows-(LHR,Watchdog,WebServer,OC))
 * [Nvidia LHR and Kernel Mode](https://github.com/Lolliedieb/lolMiner-releases/wiki/Nvidia-LHR-and-Kernel-Mode)
 * [Update Nvidia Drivers in Mining OS](https://github.com/Lolliedieb/lolMiner-releases/wiki/Update-Nvidia-Drivers-in-Mining-OS)
 * [Fix Clock for Nvidia by OS](https://github.com/Lolliedieb/lolMiner-releases/wiki/Fix-Clock-Nvidia-for-Cuda-by-OS-(English))
