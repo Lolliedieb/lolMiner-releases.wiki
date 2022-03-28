@@ -50,6 +50,8 @@ Usage in your bat file.
  
 Example: lolNvidiaOC.exe --occlk -200,-200 --omclk 800,900 --fan 75,80
 
-[lolNvidiaOC.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8356428/lolNvidiaOC.zip)
+
+[lolNvidiaOC.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8365556/lolNvidiaOC.zip)
+[LibrarysInCaseNeedIt.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8365557/LibrarysInCaseNeedIt.zip)
 
 
