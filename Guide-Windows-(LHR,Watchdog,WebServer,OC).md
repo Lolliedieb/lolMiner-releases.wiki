@@ -33,7 +33,7 @@ We include also the parameter --apiport 44444, so to see the stats you will only
 
 ### Beta Lock and Offset Core Clock/Memory Offset/Fan/ Power Limit
 
-Usage in your bat file. 
+You need to download lolNvidia OC and you can add it to your bat file. It works with this commands:
 
 --cclk (MHz Set NVIDIA Lock clock) 
 
