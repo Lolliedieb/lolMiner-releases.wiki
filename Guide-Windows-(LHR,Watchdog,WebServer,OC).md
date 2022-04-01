@@ -8,6 +8,9 @@ That applies to ETH LHR and also to ETH + TON.
 > Use MSI Afterburner
 > Use CMD Line as Administrator using Nvidia-smi, like `nvidia-smi -i 0 -lgc 1200`, that will apply to GPU 0 1200 lock Core
 > Use lolMiner as parameters using --cclk, `--cclk 1200,1500,*,1200`, that will apply 1200 to GPU0 and GPU3, 1500 to GPU1 and GPU2 will be jumped.
+
+> DON'T USE --mclk THAT DOESN'T WORK FOR ETH, IT WAS A SPECIAL FUNCTION FOR TON
+
 ![image](https://user-images.githubusercontent.com/38668405/153762225-e651e7da-f187-4825-b648-89eb83942d32.png)
 
 To be able lolMiner to run this parameters you need to put in the lolMiner.exe `Run this program as administrator`, you have a small guide in the photo.
@@ -33,7 +36,7 @@ We include also the parameter --apiport 44444, so to see the stats you will only
 
 ### Beta Lock and Offset Core Clock/Memory Offset/Fan/ Power Limit
 
-You need to download lolNvidia OC and you can add it to your bat file. It works with this commands:
+You need to download lolNvidia OC and you can add it to your bat file. It works with this commands, that will not work directly on lolMiner.exe
 
 --cclk (MHz Set NVIDIA Lock clock) 
 
