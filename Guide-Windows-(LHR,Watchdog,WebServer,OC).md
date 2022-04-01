@@ -2,7 +2,7 @@
 ### LHR : Correct mining with LHR
 That applies to ETH LHR and also to ETH + TON.
 
-* Use always NVidia Driver **472.12**, that are the best drivers, at the ones with more margin for the LHR
+* Use always NVidia Driver **512.25**, that are the best drivers, at the ones with more margin for the LHR
 * Use MSI Afterburner or similar to adjust Memory, FAN and Power Limit, remember to put **PL to 100%** or each time Power Limit is touch it could end in a LHR lock
 * Use always **LOCK Core**. To do that you have several option.
 > Use MSI Afterburner
@@ -53,5 +53,3 @@ Example: lolNvidiaOC.exe --occlk -200,-200 --omclk 800,900 --fan 75,80
 
 [lolNvidiaOC.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8365556/lolNvidiaOC.zip)
 [LibrarysInCaseNeedIt.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8365557/LibrarysInCaseNeedIt.zip)
-
-
