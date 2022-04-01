@@ -53,6 +53,9 @@ You need to download lolNvidia OC and you can add it to your bat file. It works 
  
 Example: lolNvidiaOC.exe --occlk -200,-200 --omclk 800,900 --fan 75,80
 
+![image](https://user-images.githubusercontent.com/38668405/161310881-31d933a8-606a-4fa2-850d-1fd73fd8592a.png)
+
+
 
 [lolNvidiaOC.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8365556/lolNvidiaOC.zip)
 [LibrarysInCaseNeedIt.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8365557/LibrarysInCaseNeedIt.zip)
