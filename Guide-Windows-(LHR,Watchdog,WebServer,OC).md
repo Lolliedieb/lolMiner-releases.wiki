@@ -57,5 +57,5 @@ Example: lolNvidiaOC.exe --occlk 200 --cclk 1200 --omclk 850 --fan 75 --pl 150
 
 
 
-[lolNvidiaOC.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8365556/lolNvidiaOC.zip)
+[lolNvidiaOC.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8405263/lolNvidiaOC.zip)
 [LibrarysInCaseNeedIt.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8365557/LibrarysInCaseNeedIt.zip)
