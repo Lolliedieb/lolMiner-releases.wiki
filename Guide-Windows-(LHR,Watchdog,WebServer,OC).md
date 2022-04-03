@@ -48,7 +48,7 @@ You need to download lolNvidia OC and you can add it to your bat file. It works 
 
 --fan  (Percentage 0 - 100: -1 = default) 
 
---restart (all values) 
+--reset/restart (all values) 
 
  
 Example: lolNvidiaOC.exe --occlk 200 --cclk 1200 --omclk 850 --fan 75 --pl 150
