@@ -2,7 +2,7 @@
 ### LHR : Correct mining with LHR
 That applies to ETH LHR and also to ETH + TON.
 
-* Use always NVidia Driver **512.25**, that are the best drivers, at the ones with more margin for the LHR
+* Use always NVidia Driver **512.15**, that are the best drivers, at the ones with more margin for the LHR
 * Use MSI Afterburner or similar to adjust Memory, FAN and Power Limit, remember to put **PL to 100%** or each time Power Limit is touch it could end in a LHR lock
 * Use always **LOCK Core**. To do that you have several option.
 > Use MSI Afterburner
