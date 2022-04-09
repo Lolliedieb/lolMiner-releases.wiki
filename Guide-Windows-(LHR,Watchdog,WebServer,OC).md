@@ -41,7 +41,7 @@ Please only edit these parameters:
 * set "WORKER=lolMiner" That is the worker name
 * set "EXTRAPARAMETERS="  That is to add extra values, like TLS Connection, or the dual mining 
 
-* set Parameters_lolNvidiaOC=" That is to use in combination with lolNvidiaOC.exe to put parameters to the Nvidia GPUs
+* set Parameters_lolNvidiaOC=" That is to use in combination with lolNvidiaOC.exe to put parameters to the Nvidia GPUs, needs lolNvidiaOC.exe As Administrator
 
 * set "lolMiner_Directory=" In case is not found it could be add the folder, that is usefull in case is problems with Administrator runs
 
