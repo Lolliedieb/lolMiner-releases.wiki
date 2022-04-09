@@ -15,7 +15,7 @@ The "wall of stats". To personalize your stats there are different parameters, y
 * memclk: Memory Clock in Mhz, that depending on Nvidia or AMD it is show different
 * coreT: Temperature of the Core
 * juncT: Temperature Junction of the Core, this will be avalaible in all Polaris & newer
-* memT: Memory Temperature, this is not avalaible in all the GPUs, at the moment only in Vega, Navi and Big Navi
+* memT: Memory Temperature, this depend from the GPU model.
 * fanPct : Fan speed in %
 * speedctxc : Does the g/s to h/s conversion for cortex (CTCX)
 * fidelity : Cuckoo Solver Accuracy, fraction of found graph cycles over expected number
