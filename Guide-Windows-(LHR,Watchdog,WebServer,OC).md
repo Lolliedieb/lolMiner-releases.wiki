@@ -35,18 +35,18 @@ Mhs have to be selected in set "WATCHDOG=0" changing the 0 and the check is done
 
 Please only edit these parameters:
 
-set "ALGO=ETHASH" The selected algo
-set "POOL=eth.2miners.com:2020" That is the pool of the algo
-set "WALLET=0x155da78b788ab54bea1340c10a5422a8ae88142f" That is the wallet of the algo
-set "WORKER=lolMiner" That is the worker name
-set "EXTRAPARAMETERS="  That is to add extra values, like TLS Connection, or the dual mining 
+* set "ALGO=ETHASH" The selected algo
+* set "POOL=eth.2miners.com:2020" That is the pool of the algo
+* set "WALLET=0x155da78b788ab54bea1340c10a5422a8ae88142f" That is the wallet of the algo
+* set "WORKER=lolMiner" That is the worker name
+* set "EXTRAPARAMETERS="  That is to add extra values, like TLS Connection, or the dual mining 
 
-set Parameters_lolNvidiaOC=" That is to use in combination with lolNvidiaOC.exe to put parameters to the Nvidia GPUs
+* set Parameters_lolNvidiaOC=" That is to use in combination with lolNvidiaOC.exe to put parameters to the Nvidia GPUs
 
-set "lolMiner_Directory=" In case is not found it could be add the folder, that is usefull in case is problems with Administrator runs
+* set "lolMiner_Directory=" In case is not found it could be add the folder, that is usefull in case is problems with Administrator runs
 
-set "WATCHDOG=0" That is the Mhs for the Watchdog in case goes down of that value it will restart
-set "TIMEOUT=180" That is the value of seconds that is checked if miner is running and if it is over the Watchdog Mhs.
+* set "WATCHDOG=0" That is the Mhs for the Watchdog in case goes down of that value it will restart
+* set "TIMEOUT=180" That is the value of seconds that is checked if miner is running and if it is over the Watchdog Mhs.
 
 
 ### WebServer Stats:
