@@ -27,9 +27,27 @@ More Tips & Tricks:
 * How to load MSI AfterBurner Profile directly from the bat file, just including : C:\Program Files (x86)\MSI Afterburner\MSIAfterburner.exe -Profile1
 
 ### Watchdog:
-We include a bat file, with an autowatchdog, in case Mhs go to 0 Mhs after a maximal of 60seconds, miner will stop and restarted.
+We include a bat file, with an autowatchdog, in case Mhs go down to the desidered Mhs after a maximal of x seconds, miner will stop and restarted.
 
-[mine_algo_webserver_watchdog.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8095443/mine_algo_webserver_watchdog.zip)
+[mine_algo_webserver_watchdog.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8457178/mine_algo_webserver_watchdog.zip)
+
+Mhs have to be selected in set "WATCHDOG=0" changing the 0 and the check is done in set "TIMEOUT=180", 180 means each 180 seconds (3 Minuts)
+
+Please only edit these parameters:
+
+set "ALGO=ETHASH" The selected algo
+set "POOL=eth.2miners.com:2020" That is the pool of the algo
+set "WALLET=0x155da78b788ab54bea1340c10a5422a8ae88142f" That is the wallet of the algo
+set "WORKER=lolMiner" That is the worker name
+set "EXTRAPARAMETERS="  That is to add extra values, like TLS Connection, or the dual mining 
+
+set Parameters_lolNvidiaOC=" That is to use in combination with lolNvidiaOC.exe to put parameters to the Nvidia GPUs
+
+set "lolMiner_Directory=" In case is not found it could be add the folder, that is usefull in case is problems with Administrator runs
+
+set "WATCHDOG=0" That is the Mhs for the Watchdog in case goes down of that value it will restart
+set "TIMEOUT=180" That is the value of seconds that is checked if miner is running and if it is over the Watchdog Mhs.
+
 
 ### WebServer Stats:
 We include also the parameter --apiport 44444, so to see the stats you will only need a webbrowser and put `http://ip_rig:44444/gui` 
