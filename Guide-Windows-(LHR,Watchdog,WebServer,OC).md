@@ -53,6 +53,8 @@ Example: lolNvidiaOC.exe --cclk 1200,1200 --delay 20 --omclk 850,850 --fan 75,75
 
 That will put clock 1200 to both GPU0 and GPU1, it will wait 20 seconds, so DAG can be created and then apply the Memory Offset and FAN Speed.
 
+A 0 value will skip the GPU
+
 [lolNvidiaOC.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8702651/lolNvidiaOC.zip)
 
 [LibrarysInCaseNeedIt.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8365557/LibrarysInCaseNeedIt.zip)
