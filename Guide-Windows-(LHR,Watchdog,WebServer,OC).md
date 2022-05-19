@@ -10,7 +10,7 @@ That applies to ETH LHR and also to ETH + TON or ALPH
 ### Watchdog:
 We include a bat file, with an autowatchdog, in case Mhs go down to the desidered Mhs after a maximal of x seconds, miner will stop and restarted.
 
-[mine_watchdog.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8702635/mine_watchdog.zip)
+[mine_watchdog.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8728257/mine_watchdog.zip)
 
 Mhs have to be selected in set "WATCHDOG=0" changing the 0 and the check is done in set "TIMEOUT=180", 180 means each 180 seconds (3 Minuts)
 
