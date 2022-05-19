@@ -61,6 +61,9 @@ If you want to increase your TON Speed, you just need to increase the Core of th
 
 **Core Voltage**, remember to increase it if you increase your Core Value. If you don't do it GPUs will crash.
 
+## --dualfactor (Since 1.51)
+It is build in a way such that the hashrate of the Ton / Aleph solver will be dualfactor * Eth hash rate. So for example if the factor is 25 and the Eth hash rate is 59.5 mh/s, then the dual hash rate will be 25 times 59.5 mh/s = 1487,5 mh/s. The maximum dual factor at the moment is 64, a value of 0 will disable dual mining on the GPU. Using the parameter will skip all tuning of the dual algorithm and set the ratio directly after DAG build. Note that if you turn the value too high, then the Ethash hash rate might fall, turning it lower usually decreases energy intake.
+
 ## --maxdualimpact
 To limit the impact of dual mining to the hashrate of the primary algrorithm, we have to use the parameter --maxdualimpact. Can be a comma separated list of values, * can be used to skip over a card (what means using its default)
 
