@@ -1,4 +1,4 @@
-First of all, many thanks to mmpOS Team for the binary, in MMPOS that is done much more easy [mmpOS](mmpos.eu)
+First of all, many thanks to mmpOS Team for the binary, in MMPOS that is done much more easy [mmpOS](http://mmpos.eu)
 
 You can use public nodes like:
 
