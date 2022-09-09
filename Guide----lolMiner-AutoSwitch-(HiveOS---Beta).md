@@ -1,4 +1,4 @@
-We have developed a script with the help of [hashrate.no](https://hashrate.no/) to check which is the most profitable algo each 60min. 
+We have developed a script with the help of [hashrate.no](https://hashrate.no/) to check which is the most profitable algo each 60min. It will not apply OCs, but a Telegram Notification is send to change it if you need it.
 
 The script has to be loaded as Custom Miner in HiveOS, you can select the coin or pool you want, that will not affect to the miner, in the example we choose for example BEAM.
 
