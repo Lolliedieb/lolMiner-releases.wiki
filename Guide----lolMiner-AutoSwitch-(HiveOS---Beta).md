@@ -1,0 +1,101 @@
+We have developed a script with the help of [hashrate.no](https://hashrate.no/) to check which is the most profitable algo each 60min. 
+
+The script has to be loaded as Custom Miner in HiveOS, you can select the coin or pool you want, that will not affect to the miner, in the example we choose for example BEAM.
+
+![image](https://user-images.githubusercontent.com/38668405/189352117-8912b1c0-40b5-4c18-a272-a4893d048e3d.png)
+
+Now you have to enter in Setup Miner Config go to Installation URL and write:
+
+https://github.com/Lolliedieb/lolMiner-releases/files/9535452/lolminer-1.55a.SwitchHiveOS.tar.gz
+
+That will automatic write lolminer in miner name, the file URL is the included in this guide at the end, we will included in releases after testing.
+
+![image](https://user-images.githubusercontent.com/38668405/189353954-c97cc1cb-9700-450e-94f1-b51aeaf6a9a7.png)
+
+We recommend to add in Wallet and worker Template : --worker %WORKER_NAME%
+Pool URL: is not need it, but you need to write something
+Pass: can be used as global extra information like --cclk, --hstats, ...
+
+Most important point now is Extra config arguments:
+
+That has to be filled for the autoswitch like:
+
+ALGO,pool,user,hashrate
+DUALALGO,pool,user,dualpool,dualuser,hashrate,dualhashrate
+
+Here is an example for BEAM,ERG,ETC,ETC+KAS,ETH,ETH+KAS,FLUX
+
+`BEAM,beam.2miners.com:5252,fb5990d0ab7dd980f6480afea116a6337a799c2007470d2093db09b207e307ae0,215`
+
+
+`ERG,erg.2miners.com:8888,9ej5D5F5f2MWG6qnXSsKWAutcd25ooZwuSxCV45cLHLNSoaQ87f,800`
+
+
+`ETC,etc.hiveon.com:4444,0x5f93d6422f61e05562D04e1f5EDC438fCE83E24e,401`
+
+
+`ETC+KAS,etc.hiveon.com:4444,0x5f93d6422f61e05562D04e1f5EDC438fCE83E24e,pool.woolypooly.com:3112,kaspa:qzl08nu05y7qjxd4z539asuc56hmz9qkkl9rxhqyyxac7cyzdevqx359jw54g,397,2681`
+
+
+`ETH,eth-de.flexpool.io:4444,0x7CC61882a1aC122E39Fa56451e3AAC52F9daDb84,401`
+
+
+`ETH+KAS,eth-de.flexpool.io:4444,0x7CC61882a1aC122E39Fa56451e3AAC52F9daDb84,pool.woolypooly.com:3112,kaspa:qzl08nu05y7qjxd4z539asuc56hmz9qkkl9rxhqyyxac7cyzdevqx359jw54g,397,2681`
+
+
+`FLUX,flux.2miners.com:9090,t1XVqNndKuCJyD2dF3Dfo9TAu69JoMaTf3S,280`
+
+
+Let's analyse a pair of lines:
+
+`BEAM,beam.2miners.com:5252,fb5990d0ab7dd980f6480afea116a6337a799c2007470d2093db09b207e307ae0,215`
+
+`Algo : Beam`
+`Pool : beam.2miners.com:5252`
+`User : fb5990d0ab7dd980f6480afea116a6337a799c2007470d2093db09b207e307ae0`
+`Hashrate Rig in BEAM: 215`
+
+
+`ETC+KAS,etc.hiveon.com:4444,0x5f93d6422f61e05562D04e1f5EDC438fCE83E24e,pool.woolypooly.com:3112,kaspa:qzl08nu05y7qjxd4z539asuc56hmz9qkkl9rxhqyyxac7cyzdevqx359jw54g,397,2681`
+
+`Algo : ETC+KAS`
+`Pool ETC : etc.hiveon.com:4444`
+`User ETC : 0x5f93d6422f61e05562D04e1f5EDC438fCE83E24e`
+`Dual Pool KAS : pool.woolypooly.com:3112`
+`Dual User KAS : kaspa:qzl08nu05y7qjxd4z539asuc56hmz9qkkl9rxhqyyxac7cyzdevqx359jw54g`
+`Hashrate ETC : 397`
+`Hashrate KASPA : 2681`
+
+All possible algos at the moment are:
+
+* AE
+* BEAM
+* BTG
+* CTXC
+* ERG
+* ETC+ALPH
+* ETC
+* ETC+KAS
+* ETH+ALPH
+* ETH
+* ETH+KAS
+* FLUX
+* GRIN
+* MWC
+
+We will to include more in the future.
+
+Extra information:
+
+* For pools, if you want to use TLS/SSL Pools you can put ssl://pool.
+
+* Telegram advise, in case Algo is changed a Telegram notification will be send.
+![image](https://user-images.githubusercontent.com/38668405/189355513-7ebd4c79-b2c9-45ac-a8d8-7d507d9350da.png)
+
+* If you want to make bigger the Extra Config just scroll in the corner.
+
+![image](https://user-images.githubusercontent.com/38668405/189354935-c19db44f-e59e-4234-b83f-a16a59ea0cca.png)
+
+
+[lolminer-1.55a.SwitchHiveOS.tar.gz](https://github.com/Lolliedieb/lolMiner-releases/files/9535452/lolminer-1.55a.SwitchHiveOS.tar.gz)
+
