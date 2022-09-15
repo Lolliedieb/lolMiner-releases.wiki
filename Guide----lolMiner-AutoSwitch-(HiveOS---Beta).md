@@ -6,7 +6,7 @@ The script has to be loaded as Custom Miner in HiveOS, you can select the coin o
 
 Now you have to enter in Setup Miner Config go to Installation URL and write:
 
-https://github.com/Lolliedieb/lolMiner-releases/files/9535452/lolminer-1.55a.SwitchHiveOS.tar.gz
+https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.57/lolminer-1.57.SwitchHiveOS.tar.gz
 
 That will automatic write lolminer in miner name, the file URL is the included in this guide at the end, we will included in releases after testing.
 
@@ -82,6 +82,13 @@ All possible algos at the moment are:
 * FLUX
 * GRIN
 * MWC
+* NH-Autolykos
+* NH-Beam
+* NH-Etchash
+* NH-Etchash+ALPH
+* NH-Etchash+KAS
+* NH-ZelHash
+
 
 We will to include more in the future.
 
@@ -96,6 +103,8 @@ Extra information:
 
 ![image](https://user-images.githubusercontent.com/38668405/189354935-c19db44f-e59e-4234-b83f-a16a59ea0cca.png)
 
+* if you want to add clocks for Nvidia, you can also after the user put different parameters, for example: 
 
-[lolminer-1.55a.SwitchHiveOS.tar.gz](https://github.com/Lolliedieb/lolMiner-releases/files/9535452/lolminer-1.55a.SwitchHiveOS.tar.gz)
+`BEAM,beam.2miners.com:5252,fb5990d0ab7dd980f6480afea116a6337a799c2007470d2093db09b207e307ae0 --tstop 70 --tstart 50,215`
 
+That will do the check of hashrate and add the temperature stop at 70 and temperature start at 50
