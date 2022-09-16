@@ -85,8 +85,6 @@ All possible algos at the moment are:
 * NH-Autolykos
 * NH-Beam
 * NH-Etchash
-* NH-Etchash+ALPH
-* NH-Etchash+KAS
 * NH-ZelHash
 
 
