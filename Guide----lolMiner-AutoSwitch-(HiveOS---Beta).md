@@ -6,7 +6,7 @@ The script has to be loaded as Custom Miner in HiveOS, you can select the coin o
 
 Now you have to enter in Setup Miner Config go to Installation URL and write:
 
-https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.57/lolminer-1.57.SwitchHiveOS.tar.gz
+https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.58/lolminer-1.58.SwitchHiveOS.tar.gz
 
 That will automatic write lolminer in miner name, the file URL is the included in this guide at the end, we will included in releases after testing.
 
@@ -109,4 +109,4 @@ Extra information:
 `BEAM,beam.2miners.com:5252,fb5990d0ab7dd980f6480afea116a6337a799c2007470d2093db09b207e307ae0 --tstop 70 --tstart 50,215`
 
 That will do the check of hashrate and add the temperature stop at 70 and temperature start at 50
-[lolminer-1.57.Beta.SwitchHiveOS.tar.gz](https://github.com/Lolliedieb/lolMiner-releases/files/9615434/lolminer-1.57.Beta.SwitchHiveOS.tar.gz)
+
