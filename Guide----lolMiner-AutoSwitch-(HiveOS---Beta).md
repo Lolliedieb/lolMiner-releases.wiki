@@ -73,18 +73,20 @@ All possible algos at the moment are:
 * BTG
 * CTXC
 * ERG
-* ETC+ALPH
 * ETC
+* ETC+ALPH
 * ETC+KAS
-* ETH+ALPH
-* ETH
-* ETH+KAS
+* ETHW
+* ETHW+ALPH
+* ETHW+KAS
 * FLUX
 * GRIN
 * MWC
 * NH-Autolykos
 * NH-Beam
 * NH-Etchash
+* NH-Etchash+ALPH
+* NH-Etchash+KAS
 * NH-ZelHash
 
 
