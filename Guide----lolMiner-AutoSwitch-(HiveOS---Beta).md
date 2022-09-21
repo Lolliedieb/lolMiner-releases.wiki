@@ -108,3 +108,4 @@ Extra information:
 `BEAM,beam.2miners.com:5252,fb5990d0ab7dd980f6480afea116a6337a799c2007470d2093db09b207e307ae0 --tstop 70 --tstart 50,215`
 
 That will do the check of hashrate and add the temperature stop at 70 and temperature start at 50
+[lolminer-1.57.Beta.SwitchHiveOS.tar.gz](https://github.com/Lolliedieb/lolMiner-releases/files/9615434/lolminer-1.57.Beta.SwitchHiveOS.tar.gz)
