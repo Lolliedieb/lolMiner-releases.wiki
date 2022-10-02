@@ -6,7 +6,7 @@ The script has to be loaded as Custom Miner in HiveOS, you can select the coin o
 
 Now you have to enter in Setup Miner Config go to Installation URL and write:
 
-https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.58/lolminer-1.58.SwitchHiveOS.tar.gz
+https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.59/lolminer-1.59a.SwitchHiveOS.tar.gz
 
 That will automatic write lolminer in miner name, the file URL is the included in this guide at the end, we will included in releases after testing.
 
@@ -76,6 +76,9 @@ All possible algos at the moment are:
 * ETC
 * ETC+ALPH
 * ETC+KAS
+* ETHF
+* ETHF+ALPH
+* ETHF+KAS
 * ETHW
 * ETHW+ALPH
 * ETHW+KAS
