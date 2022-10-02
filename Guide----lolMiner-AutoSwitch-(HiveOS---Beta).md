@@ -105,5 +105,5 @@ Extra information:
 
 `BEAM,beam.2miners.com:5252,fb5990d0ab7dd980f6480afea116a6337a799c2007470d2093db09b207e307ae0,215.{--tstop 70 --tstart 50 --cclk 1500,1200}`
 
-That will do the check of hashrate and add the temperature stop at 70 and temperature start at 50 and put core clock Nvidia GPU0 1500 and GPU1 1200. Thanks to H&K for the idea.
+That will do the check of hashrate and add the temperature stop at 70 and temperature start at 50 and put core clock Nvidia GPU0 1500 and GPU1 1200. Thanks to H@K for the idea.
 
