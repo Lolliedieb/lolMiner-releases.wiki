@@ -27,21 +27,15 @@ Here is an example for BEAM,ERG,ETC,ETC+KAS,ETH,ETH+KAS,FLUX
 
 `BEAM,beam.2miners.com:5252,fb5990d0ab7dd980f6480afea116a6337a799c2007470d2093db09b207e307ae0,215`
 
-
 `ERG,erg.2miners.com:8888,9ej5D5F5f2MWG6qnXSsKWAutcd25ooZwuSxCV45cLHLNSoaQ87f,800`
-
 
 `ETC,etc.hiveon.com:4444,0x5f93d6422f61e05562D04e1f5EDC438fCE83E24e,401`
 
-
 `ETC+KAS,etc.hiveon.com:4444,0x5f93d6422f61e05562D04e1f5EDC438fCE83E24e,pool.woolypooly.com:3112,kaspa:qzl08nu05y7qjxd4z539asuc56hmz9qkkl9rxhqyyxac7cyzdevqx359jw54g,397,2681`
-
 
 `ETH,eth-de.flexpool.io:4444,0x7CC61882a1aC122E39Fa56451e3AAC52F9daDb84,401`
 
-
 `ETH+KAS,eth-de.flexpool.io:4444,0x7CC61882a1aC122E39Fa56451e3AAC52F9daDb84,pool.woolypooly.com:3112,kaspa:qzl08nu05y7qjxd4z539asuc56hmz9qkkl9rxhqyyxac7cyzdevqx359jw54g,397,2681`
-
 
 `FLUX,flux.2miners.com:9090,t1XVqNndKuCJyD2dF3Dfo9TAu69JoMaTf3S,280`
 
@@ -107,9 +101,9 @@ Extra information:
 
 ![image](https://user-images.githubusercontent.com/38668405/189354935-c19db44f-e59e-4234-b83f-a16a59ea0cca.png)
 
-* if you want to add clocks for Nvidia, you can also after the user put different parameters, for example: 
+* if you want to add clocks for Nvidia or more parameters depending the algo, you have to add at the end in `{ }` like `{--tstop 70 --tstart 50 --cclk 1500,1200}` for example: 
 
-`BEAM,beam.2miners.com:5252,fb5990d0ab7dd980f6480afea116a6337a799c2007470d2093db09b207e307ae0 --tstop 70 --tstart 50,215`
+`BEAM,beam.2miners.com:5252,fb5990d0ab7dd980f6480afea116a6337a799c2007470d2093db09b207e307ae0,215.{--tstop 70 --tstart 50 --cclk 1500,1200}`
 
-That will do the check of hashrate and add the temperature stop at 70 and temperature start at 50
+That will do the check of hashrate and add the temperature stop at 70 and temperature start at 50 and put core clock Nvidia GPU0 1500 and GPU1 1200. Thanks to H&K for the idea.
 
