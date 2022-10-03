@@ -14,7 +14,7 @@ That will automatic write lolminer in miner name, the file URL is the included i
 
 We recommend to add in Wallet and worker Template : --worker %WORKER_NAME%
 Pool URL: is not need it, but you need to write something
-Pass: can be used as global extra information like --cclk, --hstats, ...
+Pass: can be used to put API KEY from HiveOS for select the Overclocking Profile automatically.
 
 Most important point now is Extra config arguments:
 
@@ -106,4 +106,10 @@ Extra information:
 `BEAM,beam.2miners.com:5252,fb5990d0ab7dd980f6480afea116a6337a799c2007470d2093db09b207e307ae0,215.{--tstop 70 --tstart 50 --cclk 1500,1200}`
 
 That will do the check of hashrate and add the temperature stop at 70 and temperature start at 50 and put core clock Nvidia GPU0 1500 and GPU1 1200. Thanks to H@K for the idea.
+
+* Automatic Overclock Profile 
+Just add an API KEY to automatically select the Overclock Profile of the mining algo. In case is not defined it will use the default.
+![Screenshot_20221004_011237](https://user-images.githubusercontent.com/38668405/193703041-471e3398-f076-40f7-b397-3e2e1168797d.jpg)
+
+![Screenshot_20221004_011130](https://user-images.githubusercontent.com/38668405/193703044-1fcac5a0-ade4-465e-bc62-e52710799dbb.jpg)
 
