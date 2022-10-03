@@ -107,7 +107,8 @@ Extra information:
 
 That will do the check of hashrate and add the temperature stop at 70 and temperature start at 50 and put core clock Nvidia GPU0 1500 and GPU1 1200. Thanks to H@K for the idea.
 
-* **Automatic Overclock Profile **
+* **Automatic Overclock Profile**
+
 Just add an API KEY to automatically select the Overclock Profile of the mining algo. In case is not defined it will use the default.
 ![Screenshot_20221004_011237](https://user-images.githubusercontent.com/38668405/193703041-471e3398-f076-40f7-b397-3e2e1168797d.jpg)
 
