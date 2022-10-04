@@ -117,3 +117,12 @@ Just add an API KEY to automatically select the Overclock Profile of the mining 
 
 ![Screenshot_20221004_011130](https://user-images.githubusercontent.com/38668405/193703044-1fcac5a0-ade4-465e-bc62-e52710799dbb.jpg)
 
+* **Setting Up Hive OS Personal API-Key**
+-Under (HiveOS>Account Settings>Sessions) Generate new Personal API-token (Show&Copy)
+  https://id.hiveon.com/auth/realms/id/account/sessions
+-Input the API-Key into the lolMiner Auto Switcher custom miner config password field.
+ (It is Needed to Auto apply OC Settings on algo switch as per the rig saved Overclocking presets)
+
+![image](https://user-images.githubusercontent.com/38668405/193905505-dffa06f4-03dd-44a2-aa46-d61cefff0682.png)
+
+[Video Guide API KEY](https://youtu.be/EzCmEpaErlU)
