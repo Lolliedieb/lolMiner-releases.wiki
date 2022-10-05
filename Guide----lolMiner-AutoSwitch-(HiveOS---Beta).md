@@ -10,8 +10,7 @@ https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.59/lolminer-
 
 That will automatic write lolminer in miner name, the file URL is the included in this guide at the end, we will included in releases after testing.
 
-![image](https://user-images.githubusercontent.com/38668405/194027188-71a800fc-175a-454a-96da-831ff76c33f2.png)
-
+![image](https://user-images.githubusercontent.com/38668405/194034442-b3f1a86d-f810-4cc8-b089-034c4aedce9c.png)
 
 We recommend to add in Wallet and worker Template : --worker %WORKER_NAME%
 Pool URL: is not need it, but you need to write something
@@ -28,7 +27,7 @@ Here is an example for BEAM,ERG,ETC,ETC+KAS,ETH,ETH+KAS,FLUX
 
 `BEAM,beam.2miners.com:5252,fb5990d0ab7dd980f6480afea116a6337a799c2007470d2093db09b207e307ae0,215`
 
-`ERG,erg.2miners.com:8888,9ej5D5F5f2MWG6qnXSsKWAutcd25ooZwuSxCV45cLHLNSoaQ87f,800`
+`ERG,auto.richpool.pro:1557,9ej5D5F5f2MWG6qnXSsKWAutcd25ooZwuSxCV45cLHLNSoaQ87f,800`
 
 `ETC,etc.hiveon.com:4444,0x5f93d6422f61e05562D04e1f5EDC438fCE83E24e,401`
 
