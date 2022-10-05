@@ -21,6 +21,7 @@ Most important point now is Extra config arguments:
 That has to be filled for the autoswitch like:
 
 ALGO,pool,user,hashrate
+
 DUALALGO,pool,user,dualpool,dualuser,hashrate,dualhashrate
 
 Here is an example for BEAM,ERG,ETC,ETC+KAS,ETH,ETH+KAS,FLUX
