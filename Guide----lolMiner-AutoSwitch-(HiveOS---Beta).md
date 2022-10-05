@@ -102,7 +102,7 @@ All possible algos at the moment are:
 * NH-Ethash+KAS
 * NH-ZelHash
 
-Note: ALPH are in GHs.
+Note: ALPH is in GHs.
 
 We will to include more in the future.
 
