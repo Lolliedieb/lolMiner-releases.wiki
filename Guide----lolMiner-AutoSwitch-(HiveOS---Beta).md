@@ -10,7 +10,7 @@ https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.59/lolminer-
 
 That will automatic write lolminer in miner name, the file URL is the included in this guide at the end, we will included in releases after testing.
 
-![image](https://user-images.githubusercontent.com/38668405/194024544-0d748f70-6915-45d5-bfbd-1abd215414a1.png)
+![image](https://user-images.githubusercontent.com/38668405/194027188-71a800fc-175a-454a-96da-831ff76c33f2.png)
 
 
 We recommend to add in Wallet and worker Template : --worker %WORKER_NAME%
@@ -32,19 +32,22 @@ Here is an example for BEAM,ERG,ETC,ETC+KAS,ETH,ETH+KAS,FLUX
 
 `ETC,etc.hiveon.com:4444,0x5f93d6422f61e05562D04e1f5EDC438fCE83E24e,401`
 
+`ETC+ALPH,etc.hiveon.com:4444,0x5f93d6422f61e05562D04e1f5EDC438fCE83E24e,de.alephium.herominers.com:1199,18VSc5aofZqSaVNh88Ekbs5cyoWyBYWXAYScH8JNAXC4K,397,1431`
+
 `ETC+KAS,etc.hiveon.com:4444,0x5f93d6422f61e05562D04e1f5EDC438fCE83E24e,pool.woolypooly.com:3112,kaspa:qzl08nu05y7qjxd4z539asuc56hmz9qkkl9rxhqyyxac7cyzdevqx359jw54g,397,2681`
 
 `ETHW,de.ethw.herominers.com:1147,0x7CC61882a1aC122E39Fa56451e3AAC52F9daDb84,401`
 
-`ETHW+KAS,eth-de.ethw.herominers.com:1147,0x7CC61882a1aC122E39Fa56451e3AAC52F9daDb84,pool.woolypooly.com:3112,kaspa:qzl08nu05y7qjxd4z539asuc56hmz9qkkl9rxhqyyxac7cyzdevqx359jw54g,397,2681`
-
-`ETHW,de.ethw.herominers.com:1147,0x7CC61882a1aC122E39Fa56451e3AAC52F9daDb84,401`
+`ETHW+ALPH,eth-de.ethw.herominers.com:1147,0x7CC61882a1aC122E39Fa56451e3AAC52F9daDb84,de.alephium.herominers.com:1199,18VSc5aofZqSaVNh88Ekbs5cyoWyBYWXAYScH8JNAXC4K,397,1431`
 
 `ETHW+KAS,eth-de.ethw.herominers.com:1147,0x7CC61882a1aC122E39Fa56451e3AAC52F9daDb84,pool.woolypooly.com:3112,kaspa:qzl08nu05y7qjxd4z539asuc56hmz9qkkl9rxhqyyxac7cyzdevqx359jw54g,397,2681`
 
 `ETHF,de.ethf.herominers.com:1204,0x7CC61882a1aC122E39Fa56451e3AAC52F9daDb84,401`
 
+`ETHF+ALPH,eth-de.ethf.herominers.com:1204,0x7CC61882a1aC122E39Fa56451e3AAC52F9daDb84,de.alephium.herominers.com:1199,18VSc5aofZqSaVNh88Ekbs5cyoWyBYWXAYScH8JNAXC4K,397,1431`
+
 `ETHF+KAS,eth-de.ethf.herominers.com:1204,0x7CC61882a1aC122E39Fa56451e3AAC52F9daDb84,pool.woolypooly.com:3112,kaspa:qzl08nu05y7qjxd4z539asuc56hmz9qkkl9rxhqyyxac7cyzdevqx359jw54g,397,2681`
+
 
 `FLUX,de.flux.herominers.com:1200,t1XVqNndKuCJyD2dF3Dfo9TAu69JoMaTf3S,280`
 
