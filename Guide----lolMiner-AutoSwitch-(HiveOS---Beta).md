@@ -10,7 +10,8 @@ https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.59/lolminer-
 
 That will automatic write lolminer in miner name, the file URL is the included in this guide at the end, we will included in releases after testing.
 
-![image](https://user-images.githubusercontent.com/38668405/189353954-c97cc1cb-9700-450e-94f1-b51aeaf6a9a7.png)
+![image](https://user-images.githubusercontent.com/38668405/194024544-0d748f70-6915-45d5-bfbd-1abd215414a1.png)
+
 
 We recommend to add in Wallet and worker Template : --worker %WORKER_NAME%
 Pool URL: is not need it, but you need to write something
