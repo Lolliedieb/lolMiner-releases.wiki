@@ -1,6 +1,6 @@
 
 
-We have create after several request a Custom Miner to mine lolMiner in RaveOS including a CPU Mining for RaveOS. We have choose the most profitable at the moment DERO Coin, with the Dero Plus Miner. (We will try other miners in case are working better or we receive several requests).
+We have create after several request a Custom Miner to mine lolMiner in RaveOS including a CPU Mining for RaveOS. We have choose the most profitable at the moment DERO Coin, with the Dero Plus Miner to [Whalesburg pool](https://whalesburg.com/pool/dero1). (We will try other miners in case are working better or we receive several requests).
 
 It is really easy to mine it, just add in the Extra Arguments: A `_` follow by the wallet  `_derowallet` to start mining. Remember you can get your dero wallet register in the network or directly from an exchange like Tradeogre.
 
