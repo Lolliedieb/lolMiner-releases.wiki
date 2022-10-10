@@ -1,13 +1,14 @@
 
 
-We have create after several request a Custom Miner to mine lolMiner in RaveOS including a CPU Mining for RaveOS. We have choose the most profitable at the moment DERO Coin, with the Dero Plus Miner to [Whalesburg pool](https://whalesburg.com/pool/dero1). (We will try other miners in case are working better or we receive several requests).
+We have create after several request a Custom Miner to mine lolMiner in RaveOS including a CPU Mining for RaveOS. We have choose the most profitable at the moment DERO Coin, with the Uranus AstroBTWv3 Miner to [Whalesburg pool](https://whalesburg.com/pool/dero1). (We will try other miners in case are working better or we receive several requests).
 
 It is really easy to mine it, just add in the Extra Arguments: A `--dero ` follow by the wallet  `derowallet` to start mining. Remember you can get your dero wallet register in the network or directly from an exchange like Tradeogre.
 
 Just install the Custom Miner following the RaveOS Guide: [https://github.com/ravinos/custom_mining#integration-of-the-custom-miner-archive-into-the-raveos](https://github.com/ravinos/custom_mining#integration-of-the-custom-miner-archive-into-the-raveos)
 
 Custom Miner File: 
-[lolminer-1.60-DeroRaveOS.zip](https://github.com/Lolliedieb/lolMiner-releases/files/9745142/lolminer-1.60-DeroRaveOS.zip)
+[lolminer-1.60-DeroRaveOS.zip](https://github.com/Lolliedieb/lolMiner-releases/files/9746350/lolminer-1.60-DeroRaveOS.zip)
+
 
 
 Example Configurations:
@@ -25,6 +26,6 @@ Your normal dual configuration and later _derowallet `--dualmode KASPADUAL --dua
 
 In case you want to check the dero miner, just open the console and write `screen -r dero`
 
-![image](https://user-images.githubusercontent.com/38668405/194844137-394286d8-2252-42b0-9f14-c16226c2d066.png)
+![image](https://user-images.githubusercontent.com/38668405/194867733-5d06fe0c-4909-45bf-9706-600aa3e93336.png)
 
 Note: We are not responsable about anything of the Dero Miner is only a help to all the miners request, to just help them in an easy way.
