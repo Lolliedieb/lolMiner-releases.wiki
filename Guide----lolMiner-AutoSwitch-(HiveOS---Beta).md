@@ -139,3 +139,16 @@ Just add an API KEY to automatically select the Overclock Profile of the mining 
 ![image](https://user-images.githubusercontent.com/38668405/193905505-dffa06f4-03dd-44a2-aa46-d61cefff0682.png)
 
 [Video Guide API KEY](https://youtu.be/EzCmEpaErlU)
+
+# **Nicehash Example:**
+Algo Nicehash(becareful with capital letters),pool of nicehash (we used ssl), your BTC Wallet same in all algos, hashrate
+
+`NH-Autolykos,ssl://autolykos.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,850`
+
+`NH-Etchash,ssl://etchash.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,330`
+
+`NH-Ethash,ssl://daggerhashimoto.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,330`
+
+`NH-Beam,ssl://beamv3.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,180`
+
+`NH-ZelHash,ssl://zelhash.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,1800`
