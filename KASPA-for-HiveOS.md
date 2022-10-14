@@ -9,8 +9,11 @@ Lock Core clock will work in all Nvidia, including Pascal.
 ![image](https://user-images.githubusercontent.com/38668405/195416043-82f37b5d-a341-4c9b-a9b4-b5bbed511935.png)
 
 
-Link to use for Custom Link: `https://github.com/Lolliedieb/lolMiner-releases/files/9767450/lolkaspa-1.61.CustomHiveOS.tar.gz`
+Link to use for 
+Custom Link: `https://github.com/Lolliedieb/lolMiner-releases/files/9767450/lolkaspa-1.61.CustomHiveOS.tar.gz`
+
 Wallet `%WAL%`
+
 URL `%URL%`
 
 ![image](https://user-images.githubusercontent.com/38668405/195412714-9ba1c63d-6bea-471b-8707-04c3ff43e0fc.png)
