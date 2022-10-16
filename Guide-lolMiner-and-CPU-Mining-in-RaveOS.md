@@ -9,7 +9,8 @@ Just install the Custom Miner following the RaveOS Guide: [https://github.com/ra
 * Custom Miner File Dero: 
 [lolminer-1.60-DeroRaveOS.zip](https://github.com/Lolliedieb/lolMiner-releases/files/9746350/lolminer-1.60-DeroRaveOS.zip)
 * Custom Miner File XMR (Monero): 
-[lolminer-1.60-XMRRaveOS.zip](https://github.com/Lolliedieb/lolMiner-releases/files/9757195/lolminer-1.60-XMRRaveOS.zip)
+[lolminer-1.61-XMRRaveOS.zip.zip](https://github.com/Lolliedieb/lolMiner-releases/files/9794296/lolminer-1.61-XMRRaveOS.zip.zip)
+
 
 
 Example Configurations:
