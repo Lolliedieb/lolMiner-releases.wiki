@@ -152,3 +152,5 @@ Algo Nicehash(becareful with capital letters),pool of nicehash (we used ssl), yo
 `NH-Beam,ssl://beamv3.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,180`
 
 `NH-ZelHash,ssl://zelhash.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,1800`
+
+`NH-Zhash,stratum+ssl://equihash.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,2000`
