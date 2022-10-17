@@ -9,6 +9,7 @@
 * [Guide KStratum in HiveOS for directly mine to a Node](https://github.com/Lolliedieb/lolMiner-releases/wiki/Guide-KStratum-in-HiveOS-(Kaspa-Mining-directly-to-a-Node))
 * [Guide Windows (LHR,Watchdog,WebServer,OC)](https://github.com/Lolliedieb/lolMiner-releases/wiki/Guide-Windows-(LHR,Watchdog,WebServer,OC))
 * [Guide Autoswitch](https://github.com/Lolliedieb/lolMiner-releases/wiki/Guide----lolMiner-AutoSwitch-(HiveOS---Beta))
+* [Guide Autoswitch mmpOS](https://github.com/Lolliedieb/lolMiner-releases/wiki/Guide-lolMiner-Autoswitch-mmpOS)
 * [Nvidia LHR and Kernel Mode](https://github.com/Lolliedieb/lolMiner-releases/wiki/Nvidia-LHR-and-Kernel-Mode)
 * [Update Nvidia Drivers in Mining OS](https://github.com/Lolliedieb/lolMiner-releases/wiki/Update-Nvidia-Drivers-in-Mining-OS)
 * [Fix Clock for Nvidia by OS](https://github.com/Lolliedieb/lolMiner-releases/wiki/Fix-Clock-Nvidia-for-Cuda-by-OS-(English))
