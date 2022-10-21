@@ -47,7 +47,7 @@ Algo Nicehash(becareful with capital letters),pool of nicehash (we used ssl), yo
 # How to install the scritp from a Shell. First Pause the mining and Remember to change Group Config:
 
 
-`cd /tmp && wget https://github.com/Lolliedieb/lolMiner-releases/files/9839018/lolMinerSMOS.tar.gz && tar -xvf lolMinerSMOS.tar.gz && cd /root/miner_org/ && tar -xvf lolminer-v1.61.tar.gz && mv lolminer-v1.61.tar.gz lolminer-v1.61.tar.gz.old && sudo mv lolminer-v1.61/lolMiner lolminer-v1.61/lolMinerBin && sudo mv /tmp/lolMiner lolminer-v1.61/ && tar -zcvf lolminer-v1.61.tar.gz lolminer-v1.61
+`cd /tmp && wget https://github.com/Lolliedieb/lolMiner-releases/files/9839018/lolMinerSMOS.tar.gz && tar -xvf lolMinerSMOS.tar.gz && cd /root/miner_org/ && tar -xvf lolminer-v1.61.tar.gz && mv lolminer-v1.61.tar.gz lolminer-v1.61.tar.gz.old && sudo mv lolminer-v1.61/lolMiner lolminer-v1.61/lolMinerBin && sudo mv /tmp/lolMiner lolminer-v1.61/ && tar -zcvf lolminer-v1.61.tar.gz lolminer-v1.61`
 
 ![image](https://user-images.githubusercontent.com/38668405/197198279-1ac54af4-53a2-4595-b396-c977c7ad5642.png)
 
