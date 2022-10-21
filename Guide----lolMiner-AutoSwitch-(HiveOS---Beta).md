@@ -101,6 +101,7 @@ All possible algos at the moment are:
 * NH-Ethash+ALPH
 * NH-Ethash+KAS
 * NH-ZelHash
+* NH-Zhash
 
 Note: ALPH is in GHs.
 
