@@ -10,7 +10,7 @@ Lock Core clock will work in all Nvidia, including Pascal.
 
 
 Link to use for 
-Custom Link: `https://github.com/Lolliedieb/lolMiner-releases/files/9767450/lolkaspa-1.61.CustomHiveOS.tar.gz`
+Custom Link: `https://github.com/Lolliedieb/lolMiner-releases/files/10096522/lolkaspa-1.63.CustomHiveOS.tar.gz`
 
 Wallet `%WAL%`
 
@@ -24,5 +24,6 @@ That can allow for Example in Pascal around +450Mhs at 115W or Polaris lower tha
 ![image](https://user-images.githubusercontent.com/38668405/195415208-da2c82b9-0fbc-4c59-9f22-ac0ab480a70f.png)
 
 
-[lolkaspa-1.61.CustomHiveOS.tar.gz](https://github.com/Lolliedieb/lolMiner-releases/files/9767450/lolkaspa-1.61.CustomHiveOS.tar.gz)
+
+[lolkaspa-1.63.CustomHiveOS.tar.gz](https://github.com/Lolliedieb/lolMiner-releases/files/10096522/lolkaspa-1.63.CustomHiveOS.tar.gz)
 
