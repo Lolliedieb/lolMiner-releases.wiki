@@ -55,3 +55,4 @@ You can also use the Windows GUI to update your Bats file and OC.
 
 [lolMinerGUI1.0.1.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10164038/lolMinerGUI1.0.1.zip)
 
+Necessary DLL if fails: [https://www.microsoft.com/en-us/download/details.aspx?id=48145](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
