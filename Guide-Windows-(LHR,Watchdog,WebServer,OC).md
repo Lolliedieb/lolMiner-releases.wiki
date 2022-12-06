@@ -1,10 +1,9 @@
 
-### LHR : Correct mining with LHR
-That applies to ETH LHR and also to ETH + TON or ALPH
+### LHR : Update to Driver +522.25
 
 * Use always NVidia Driver **512.xx**, that are the best drivers, at the ones with more margin for the LHR
-* Use lolNvidiaOC.exe (end of the page) or MSI Afterburner or similar to adjust Memory, FAN and Power Limit
-* Recommended to use **LOCK Core**. 
+* Use lolMiner (end of the page) or MSI Afterburner or similar to adjust Memory, FAN and Power Limit
+* Recommended to use **LOCK Core** + Core Offset. 
 
 
 ### Watchdog:
@@ -31,30 +30,28 @@ Please only edit these parameters:
 ### WebServer Stats:
 We include also the parameter --apiport 44444, so to see the stats you will only need a webbrowser and put `http://ip_rig:44444/gui` 
 
-### Beta Lock and Offset Core Clock/Memory Offset/Fan/ Power Limit
+### Lock and Offset Core Clock/Memory Offset/Fan/ Power Limit
 
-You need to download lolNvidia OC and you can add it to your bat file. It works with this commands, that will not work directly on lolMiner.exe
+You need to use the parameters of the miners. It works with these commands:
 
 --cclk (MHz Set NVIDIA Lock clock) 
 
---occlk (MHz: 0 = default; NVIDIA offset clock) 
+--coff (MHz: 0 = default; NVIDIA offset clock) 
 
---omclk (MHz: 0 = default; NVIDIA offset memory) 
+--mclk (MHz Set NVIDIA Lock Memory clock, for solo KASPA or ALPH put 810) 
+
+--moff (MHz: 0 = default; NVIDIA offset memory) 
 
 --pl (NVIDIA Set Power Limit W) 
 
---fan  (Percentage 0 - 100: -1 = default) 
+--fan  (Percentage 0 - 100) 
 
---delay (x seconds, it can be used several times)
+A * value will skip the GPU
 
---reset/restart (all values) 
 
-Example: lolNvidiaOC.exe --cclk 1200,1200 --delay 20 --omclk 850,850 --fan 75,75
+#Windows GUI
 
-That will put clock 1200 to both GPU0 and GPU1, it will wait 20 seconds, so DAG can be created and then apply the Memory Offset and FAN Speed.
+You can also use the Windows GUI to update your Bats file and OC.
 
-A 0 value will skip the GPU
+[lolMinerGUI1.0.1.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10164038/lolMinerGUI1.0.1.zip)
 
-[lolNvidiaOC.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8702651/lolNvidiaOC.zip)
-
-[LibrarysInCaseNeedIt.zip](https://github.com/Lolliedieb/lolMiner-releases/files/8365557/LibrarysInCaseNeedIt.zip)
