@@ -7,7 +7,7 @@
 * [Guide to configure Dual Mining ETH/ETC/UBQH + KASPA](https://github.com/Lolliedieb/lolMiner-releases/wiki/Guide-to-configure-Dual-Mining-ETH-ETC-UBQH---KASPA)
 * [Guide Tuning Dual Mining ETH/ETC/UBQH + KASPA/ALPH](https://github.com/Lolliedieb/lolMiner-releases/wiki/Tuning-guide-Dual)
 * [Guide KStratum in HiveOS for directly mine to a Node](https://github.com/Lolliedieb/lolMiner-releases/wiki/Guide-KStratum-in-HiveOS-(Kaspa-Mining-directly-to-a-Node))
-* [Guide Windows (LHR,Watchdog,WebServer,OC)](https://github.com/Lolliedieb/lolMiner-releases/wiki/Guide-Windows-(LHR,Watchdog,WebServer,OC))
+* [Guide Windows (LHR,Watchdog,WebServer,OC,GUI)](https://github.com/Lolliedieb/lolMiner-releases/wiki/Guide-Windows-(LHR,Watchdog,WebServer,OC))
 * [Guide Autoswitch](https://github.com/Lolliedieb/lolMiner-releases/wiki/Guide----lolMiner-AutoSwitch-(HiveOS---Beta))
 * [Guide Autoswitch mmpOS](https://github.com/Lolliedieb/lolMiner-releases/wiki/Guide-lolMiner-Autoswitch-mmpOS)
 * [Nvidia LHR and Kernel Mode](https://github.com/Lolliedieb/lolMiner-releases/wiki/Nvidia-LHR-and-Kernel-Mode)
