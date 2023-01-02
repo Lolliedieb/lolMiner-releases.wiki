@@ -6,7 +6,7 @@ The script has to be loaded as Custom Miner in HiveOS, you can select the coin o
 
 Now you have to enter in Setup Miner Config go to Installation URL and write:
 
-https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.65/lolminer-1.65.SwitchHiveOS.tar.gz
+https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.65a/lolminer-1.65a.SwitchHiveOS.tar.gz
 
 That will automatic write lolminer in miner name, the file URL is the included in this guide at the end, we will included in releases after testing.
 
@@ -38,7 +38,7 @@ Here is an example for BEAM,ERG,ETC,ETC+KAS,ETH,ETH+KAS,FLUX
 
 `ETHW,de.ethw.herominers.com:1147,0x7CC61882a1aC122E39Fa56451e3AAC52F9daDb84,401`
 
-`ETHW+ALPH,eth-de.ethw.herominers.com:1147,0x7CC61882a1aC122E39Fa56451e3AAC52F9daDb84,de.alephium.herominers.com:1199,18VSc5aofZqSaVNh88Ekbs5cyoWyBYWXAYScH8JNAXC4K,397,1431`
+`ETHW+ALPH,eth-de.ethw.herominers.com:1147,0x7CC61882a1aC122E39Fa56451e3AAC52F9daDb84,de.alephium.herominers.com:1199,18VSc5aofZqSaVNh88Ekbs5cyoWyBYWXAYScH8JNAXC4K,397,1.431`
 
 `ETHW+KAS,eth-de.ethw.herominers.com:1147,0x7CC61882a1aC122E39Fa56451e3AAC52F9daDb84,pool.woolypooly.com:3112,kaspa:qzl08nu05y7qjxd4z539asuc56hmz9qkkl9rxhqyyxac7cyzdevqx359jw54g,397,2681`
 
