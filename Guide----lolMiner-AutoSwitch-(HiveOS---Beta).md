@@ -75,6 +75,7 @@ Let's analyse a pair of lines:
 All possible algos at the moment are:
 
 * AE
+* ALPH
 * BEAM
 * BTG
 * CTXC
