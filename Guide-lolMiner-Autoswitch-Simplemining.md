@@ -2,7 +2,7 @@ We have developed a script with the help of [hashrate.no](https://hashrate.no/) 
 
 To run Autoswitch in Simplemining we will need to install the script of the autoswitch in the folder of lolMiner.
 
-To configure it later we will need to go to lolMiner-v1.61 configuration and add the information like
+To configure it later we will need to go to lolMiner-v1.66 configuration and add the information like
 
 ALGO,POOL,USER,HASHRATE or DUALALGO,POOL,USER,DUALPOOL,DUALUSER,Hashrate,Dualhashrate and always a space to go to next algo, like the next example:
 
@@ -90,7 +90,7 @@ To add in the calculation Watts and Price of electricy we should write hashrate/
 # How to install the scritp from a Shell. First Pause the mining and Remember to change Group Config:
 
 
-`cd /tmp && wget https://github.com/Lolliedieb/lolMiner-releases/files/10526910/lolMinerSMOS.tar.gz && tar -xvf lolMinerSMOS.tar.gz && cd /root/miner_org/ && tar -xvf lolminer-v1.61.tar.gz && mv lolminer-v1.61.tar.gz lolminer-v1.61.tar.gz.old && sudo mv lolminer-v1.61/lolMiner lolminer-v1.61/lolMinerBin && sudo mv /tmp/lolMiner lolminer-v1.61/ && tar -zcvf lolminer-v1.61.tar.gz lolminer-v1.61`
+`cd /tmp && wget https://github.com/Lolliedieb/lolMiner-releases/files/10526910/lolMinerSMOS.tar.gz && tar -xvf lolMinerSMOS.tar.gz && cd /root/miner_org/ && tar -xvf lolminer-v1.66.tar.gz && mv lolminer-v1.66.tar.gz lolminer-v1.66.tar.gz.old && sudo mv lolminer-v1.66/lolMiner lolminer-v1.66/lolMinerBin && sudo mv /tmp/lolMiner lolminer-v1.66/ && tar -zcvf lolminer-v1.66.tar.gz lolminer-v1.66`
 
 ![image](https://user-images.githubusercontent.com/38668405/197198279-1ac54af4-53a2-4595-b396-c977c7ad5642.png)
 
@@ -99,6 +99,6 @@ To add in the calculation Watts and Price of electricy we should write hashrate/
 
 
 # How to uninstall the scritp from a Shell. First Pause the mining and Remember to change Group Config:
-`rm /root/miner_org/lolminer-v1.61.tar.gz`
+`rm /root/miner_org/lolminer-v1.66.tar.gz`
 
 
