@@ -213,6 +213,21 @@ That will mine FLUX + ZIL:
 
 ![image](https://user-images.githubusercontent.com/38668405/215289752-0a568224-6aa6-410d-bc54-beb74ea22f93.png)
 
+That will mine ERGO + ZIL:
+
+`ERG,auto.richpool.pro:1557,9ej5D5F5f2MWG6qnXSsKWAutcd25ooZwuSxCV45cLHLNSoaQ87f,{--cclk 1500 --moff 1000}`
+
+`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1500 --moff 1500}`
+
+![image](https://user-images.githubusercontent.com/38668405/215290473-e1f41363-7aed-4c2f-a93f-0757dd31dfbf.png)
+
+That will mine BEAM + ZIL:
+
+`BEAM,beam.2miners.com:5252,fb5990d0ab7dd980f6480afea116a6337a799c2007470d2093db09b207e307ae0,{--cclk 1500 --moff 500}`
+
+`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1500 --moff 1500}`
+
+![image](https://user-images.githubusercontent.com/38668405/215290532-dc17f814-cf99-438e-a254-9638a85afb13.png)
 
 
 
