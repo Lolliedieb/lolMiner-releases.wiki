@@ -120,7 +120,7 @@ Extra information:
 
 ![image](https://user-images.githubusercontent.com/38668405/189354935-c19db44f-e59e-4234-b83f-a16a59ea0cca.png)
 
-* if you want to add clocks for Nvidia or more parameters depending the algo, you have to add at the end in `{ }` like `{--tstop 70 --tstart 50 --cclk 1500,1200}` for example: 
+* if you want to add clocks for Nvidia or more parameters depending the algo, you have to add at the end in `{ }` like `{--tstop 70 --tstart 50 --cclk 1500,1200 --moff 800}` for example: (remember for Nvidia Driver +520 needed)
 
 `BEAM,beam.2miners.com:5252,fb5990d0ab7dd980f6480afea116a6337a799c2007470d2093db09b207e307ae0,215,{--tstop 70 --tstart 50 --cclk 1500,1200}`
 
@@ -195,6 +195,8 @@ That will mine KAS + ZIL:
 ![image](https://user-images.githubusercontent.com/38668405/215288981-5eaf5665-6799-47ee-accd-2c43d51a92a1.png)
 
 That will mine NEXA + ZIL:
+`NEXA,acc-pool.pw:16011,nexa:nqtsq5g5gxd0q7fpn3m97mp5rt9jc0v27kzvmph5qk4zhqvs,{--cclk 1500 --mclk 5000 --coff 200}`
+`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1500 --moff 1500}`
 ![image](https://user-images.githubusercontent.com/38668405/215289097-49b5afad-e912-45b6-9299-a8e30c20c531.png)
 
 
