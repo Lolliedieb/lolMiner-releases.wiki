@@ -197,6 +197,7 @@ That will mine KAS + ZIL:
 That will mine NEXA + ZIL:
 `NEXA,acc-pool.pw:16011,nexa:nqtsq5g5gxd0q7fpn3m97mp5rt9jc0v27kzvmph5qk4zhqvs,{--cclk 1500 --mclk 5000 --coff 200}`
 `ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1500 --moff 1500}`
+
 ![image](https://user-images.githubusercontent.com/38668405/215289097-49b5afad-e912-45b6-9299-a8e30c20c531.png)
 
 
