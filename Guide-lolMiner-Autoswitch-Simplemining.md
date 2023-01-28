@@ -12,6 +12,7 @@ ALGO,POOL,USER,HASHRATE or DUALALGO,POOL,USER,DUALPOOL,DUALUSER,Hashrate,Dualhas
 All possible algos at the moment are:
 
 AE
+ALPH
 BEAM
 BTG
 CTXC
@@ -29,6 +30,7 @@ FLUX
 GRIN
 KAS
 MWC
+NEXA
 NH-Autolykos
 NH-Beam
 NH-Etchash
@@ -43,15 +45,58 @@ Algo Nicehash(becareful with capital letters),pool of nicehash (we used ssl), yo
 
 `NH-Autolykos,ssl://autolykos.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,850 NH-Etchash,ssl://etchash.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,330 NH-Ethash,ssl://daggerhashimoto.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,330 NH-Beam,ssl://beamv3.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,180 NH-ZelHash,ssl://zelhash.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,1800 NH-Zhash,ssl://equihash.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,2000`
 
+# **Nicehash Example:**
+Algo Nicehash(becareful with capital letters),pool of nicehash (we used ssl), your BTC Wallet same in all algos, hashrate
+
+`NH-Autolykos,ssl://autolykos.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,850`
+
+`NH-Etchash,ssl://etchash.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,330`
+
+`NH-Ethash,ssl://daggerhashimoto.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,330`
+
+`NH-Beam,ssl://beamv3.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,180`
+
+`NH-ZelHash,ssl://zelhash.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,1800`
+
+`NH-Zhash,ssl://equihash.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,2000`
+
+# **Power and Electricity Cost Example:**
+To add in the calculation Watts and Price of electricy we should write hashrate/watts/powerprice. In case is dual mining you only need to add it in the first hashrate, not need it to duplicate it. Some example will be like this:
+
+`BEAM,beam.2miners.com:5252,fb5990d0ab7dd980f6480afea116a6337a799c2007470d2093db09b207e307ae0,215/510/0.1`
+
+`ERG,auto.richpool.pro:1557,9ej5D5F5f2MWG6qnXSsKWAutcd25ooZwuSxCV45cLHLNSoaQ87f,800/530/0.1`
+
+`ETC,etc.hiveon.com:4444,0x5f93d6422f61e05562D04e1f5EDC438fCE83E24e,401/450/0.1`
+
+`ETC+ALPH,etc.hiveon.com:4444,0x5f93d6422f61e05562D04e1f5EDC438fCE83E24e,de.alephium.herominers.com:1199,18VSc5aofZqSaVNh88Ekbs5cyoWyBYWXAYScH8JNAXC4K,397/520/0.01,1.431`
+
+`ETC+KAS,etc.hiveon.com:4444,0x5f93d6422f61e05562D04e1f5EDC438fCE83E24e,pool.woolypooly.com:3112,kaspa:qzl08nu05y7qjxd4z539asuc56hmz9qkkl9rxhqyyxac7cyzdevqx359jw54g,397/700/0.1,2681`
+
+`ETHW,de.ethw.herominers.com:1147,0x7CC61882a1aC122E39Fa56451e3AAC52F9daDb84,401/650/0.1`
+
+`ETHW+ALPH,eth-de.ethw.herominers.com:1147,0x7CC61882a1aC122E39Fa56451e3AAC52F9daDb84,de.alephium.herominers.com:1199,18VSc5aofZqSaVNh88Ekbs5cyoWyBYWXAYScH8JNAXC4K,397/600/0.1,1.431`
+
+`ETHW+KAS,eth-de.ethw.herominers.com:1147,0x7CC61882a1aC122E39Fa56451e3AAC52F9daDb84,pool.woolypooly.com:3112,kaspa:qzl08nu05y7qjxd4z539asuc56hmz9qkkl9rxhqyyxac7cyzdevqx359jw54g,397/635/0.1,2681`
+
+`ETHF,de.ethf.herominers.com:1204,0x7CC61882a1aC122E39Fa56451e3AAC52F9daDb84,401/535/0.1`
+
+`ETHF+ALPH,eth-de.ethf.herominers.com:1204,0x7CC61882a1aC122E39Fa56451e3AAC52F9daDb84,de.alephium.herominers.com:1199,18VSc5aofZqSaVNh88Ekbs5cyoWyBYWXAYScH8JNAXC4K,397,1.431/400/0.1`
+
+`ETHF+KAS,eth-de.ethf.herominers.com:1204,0x7CC61882a1aC122E39Fa56451e3AAC52F9daDb84,pool.woolypooly.com:3112,kaspa:qzl08nu05y7qjxd4z539asuc56hmz9qkkl9rxhqyyxac7cyzdevqx359jw54g,397/800/0.1,2681`
+
+`FLUX,de.flux.herominers.com:1200,t1XVqNndKuCJyD2dF3Dfo9TAu69JoMaTf3S,280/700/0.1`
 
 # How to install the scritp from a Shell. First Pause the mining and Remember to change Group Config:
 
 
-`cd /tmp && wget https://github.com/Lolliedieb/lolMiner-releases/files/9839018/lolMinerSMOS.tar.gz && tar -xvf lolMinerSMOS.tar.gz && cd /root/miner_org/ && tar -xvf lolminer-v1.61.tar.gz && mv lolminer-v1.61.tar.gz lolminer-v1.61.tar.gz.old && sudo mv lolminer-v1.61/lolMiner lolminer-v1.61/lolMinerBin && sudo mv /tmp/lolMiner lolminer-v1.61/ && tar -zcvf lolminer-v1.61.tar.gz lolminer-v1.61`
+`cd /tmp && wget https://github.com/Lolliedieb/lolMiner-releases/files/10526910/lolMinerSMOS.tar.gz && tar -xvf lolMinerSMOS.tar.gz && cd /root/miner_org/ && tar -xvf lolminer-v1.61.tar.gz && mv lolminer-v1.61.tar.gz lolminer-v1.61.tar.gz.old && sudo mv lolminer-v1.61/lolMiner lolminer-v1.61/lolMinerBin && sudo mv /tmp/lolMiner lolminer-v1.61/ && tar -zcvf lolminer-v1.61.tar.gz lolminer-v1.61`
 
 ![image](https://user-images.githubusercontent.com/38668405/197198279-1ac54af4-53a2-4595-b396-c977c7ad5642.png)
 
-[lolMinerSMOS.tar.gz](https://github.com/Lolliedieb/lolMiner-releases/files/9839018/lolMinerSMOS.tar.gz)
+[lolMinerSMOS.tar.gz](https://github.com/Lolliedieb/lolMiner-releases/files/10526910/lolMinerSMOS.tar.gz)
+
+
 
 # How to uninstall the scritp from a Shell. First Pause the mining and Remember to change Group Config:
 `rm /root/miner_org/lolminer-v1.61.tar.gz`
