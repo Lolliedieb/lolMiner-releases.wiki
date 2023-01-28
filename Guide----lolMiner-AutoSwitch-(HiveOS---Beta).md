@@ -185,7 +185,7 @@ To add in the calculation Watts and Price of electricy we should write hashrate/
 
 `FLUX,de.flux.herominers.com:1200,t1XVqNndKuCJyD2dF3Dfo9TAu69JoMaTf3S,280/700/0.1`
 
-# **ZIL Mining Example:**
+# **ANY ALGO + ZIL Mining Example:**
 We just need to add ZIL as coin like ZIL,_pool_,_wallet_,_{OC}_
 
 That will mine KAS + ZIL:
