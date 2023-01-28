@@ -93,6 +93,7 @@ All possible algos at the moment are:
 * GRIN
 * KAS
 * MWC
+* NEXA
 * NH-Autolykos
 * NH-Beam
 * NH-Etchash
