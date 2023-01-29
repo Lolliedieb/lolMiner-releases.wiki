@@ -10,6 +10,8 @@ ALGO,POOL,USER,HASHRATE or DUALALGO,POOL,USER,DUALPOOL,DUALUSER,Hashrate,Dualhas
 
 `MWC,mwc.2miners.com:1111,https://mwcproxy.bitforex.com/3044133,8 GRIN,grin.2miners.com:3030,grin1n26np6apy07576qx6yz4qayuwxcpjvl87a2mjv3jpk6mnyz8y4vq65ahjm,5 CTXC,ctxc.2miners.com:2222,0xa0fcc814850eff5e51f3385a9f4ce249365afa0f,5 BTG,btg.2miners.com:4040,AMtQQCY3oEPnNxVEDezm8wvQnWYHkQxo3m,86 BEAM,beam.2miners.com:5353,2df1568ab0cc340dedf1f3cf75af71dc90878fe5274e6243681e3bdfd8da09d91df,285 AE,pool.eu.woolypooly.com:20000,ak_2KWftbVHx4yHKoEADxz6Ub25XChBQMWiTZa99HTvYod7bJewtc,81 ETHW+ALPH,ethw.2miners.com:2020,1KJMiHwZnZHAAUxiqAKNSvVjpnB1cQ1RH4,de.alephium.herominers.com:1199,1EBjNbVAnvaVg5Z5SMRR1FaSBTJUQz1PJjCxCT6tzCDJW,622,6 ETC+ALPH,etc.2miners.com:1010,0xa0fcc814850eff5e51f3385a9f4ce249365afa0f,de.alephium.herominers.com:1199,1EBjNbVAnvaVg5Z5SMRR1FaSBTJUQz1PJjCxCT6tzCDJW,622,6 KAS,pool.woolypooly.com:3112,kaspa:qrlzhx6c89khwm4pecdklu40350c7v437ndhd6k2fecthg0x8pz9zcl3crecu,50`
 
+Write it in a Notepad and later paste it to the flighsheet.
+
 All possible algos at the moment are:
 
 AE
