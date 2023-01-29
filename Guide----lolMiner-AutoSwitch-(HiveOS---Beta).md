@@ -229,5 +229,10 @@ That will mine BEAM + ZIL:
 
 ![image](https://user-images.githubusercontent.com/38668405/215290532-dc17f814-cf99-438e-a254-9638a85afb13.png)
 
+Remember you will see small gaps for the ZIL switch like the photo. That is completely normal
+
+![Screenshot_20230129_080109_Hive OS](https://user-images.githubusercontent.com/38668405/215311262-97f57693-a5f3-416a-ba30-c9c121df4269.jpg)
+
+
 
 
