@@ -131,11 +131,11 @@ Remember you will see small gaps for the ZIL switch like the photo. That is comp
 # How to install the scritp from a Shell. First Pause the mining and Remember to change Group Config:
 
 
-`cd /tmp && wget https://github.com/Lolliedieb/lolMiner-releases/files/10530620/lolMinerSMOS.tar.gz && tar -xvf lolMinerSMOS.tar.gz && cd /root/miner_org/ && tar -xvf lolminer-v1.66.tar.gz && mv lolminer-v1.66.tar.gz lolminer-v1.66.tar.gz.old && sudo mv lolminer-v1.66/lolMiner lolminer-v1.66/lolMinerBin && sudo mv /tmp/lolMiner lolminer-v1.66/ &&  sudo mv /tmp/zilminer lolminer-v1.66/ && tar -zcvf lolminer-v1.66.tar.gz lolminer-v1.66`
+`cd /tmp && wget https://github.com/Lolliedieb/lolMiner-releases/files/10530638/lolMinerSMOS.tar.gz && tar -xvf lolMinerSMOS.tar.gz && cd /root/miner_org/ && tar -xvf lolminer-v1.66.tar.gz && mv lolminer-v1.66.tar.gz lolminer-v1.66.tar.gz.old && sudo mv lolminer-v1.66/lolMiner lolminer-v1.66/lolMinerBin && sudo mv /tmp/lolMiner lolminer-v1.66/ &&  sudo mv /tmp/zilminer lolminer-v1.66/ && tar -zcvf lolminer-v1.66.tar.gz lolminer-v1.66`
 
 ![image](https://user-images.githubusercontent.com/38668405/197198279-1ac54af4-53a2-4595-b396-c977c7ad5642.png)
 
-[lolMinerSMOS.tar.gz](https://github.com/Lolliedieb/lolMiner-releases/files/10530620/lolMinerSMOS.tar.gz)
+[lolMinerSMOS.tar.gz](https://github.com/Lolliedieb/lolMiner-releases/files/10530638/lolMinerSMOS.tar.gz)
 
 
 
