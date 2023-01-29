@@ -188,6 +188,8 @@ To add in the calculation Watts and Price of electricy we should write hashrate/
 # **ANY ALGO + ZIL Mining Example:**
 We just need to add ZIL as coin like ZIL,_pool_,_wallet_,_{OC}_
 
+_Tested with Shardpool.io, others pools need to be check._
+
 That will mine KAS + ZIL:
 
 `KAS,de.kaspa.herominers.com:1206,kaspa:qq55pn8xu2e46vcnmsqajrh2urhaarad3aa9jj02qal4ev4kv49evdqcp8pct,{--cclk 1740 --mclk 810 --coff 220}`
