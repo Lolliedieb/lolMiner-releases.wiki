@@ -90,42 +90,6 @@ To add in the calculation Watts and Price of electricy we should write hashrate/
 
 `FLUX,de.flux.herominers.com:1200,t1XVqNndKuCJyD2dF3Dfo9TAu69JoMaTf3S,280/700/0.1`
 
-# ANY ALGO + ZIL Mining Example:
-We just need to add ZIL as coin like ZIL,pool,wallet,{OC}
-
-Tested with Shardpool.io, others pools need to be check.
-
-That will mine KAS + ZIL:
-
-`KAS,de.kaspa.herominers.com:1206,kaspa:qq55pn8xu2e46vcnmsqajrh2urhaarad3aa9jj02qal4ev4kv49evdqcp8pct,{--cclk 1740 --mclk 810 --coff 220}`
-
-`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1500 --moff 1500}`
-
-That will mine NEXA + ZIL:
-
-`NEXA,acc-pool.pw:16011,nexa:nqtsq5g5gxd0q7fpn3m97mp5rt9jc0v27kzvmph5qk4zhqvs,{--cclk 1500 --mclk 5000 --coff 200}`
-
-`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1500 --moff 1500}`
-
-That will mine FLUX + ZIL:
-
-`FLUX,de.flux.herominers.com:1200,t1XVqNndKuCJyD2dF3Dfo9TAu69JoMaTf3S,{--cclk 1500 --mclk 5000 --coff 200}`
-
-`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1500 --moff 1500}`
-
-That will mine ERGO + ZIL:
-
-`ERG,auto.richpool.pro:1557,9ej5D5F5f2MWG6qnXSsKWAutcd25ooZwuSxCV45cLHLNSoaQ87f,{--cclk 1500 --moff 1000}`
-
-`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1500 --moff 1500}`
-
-That will mine BEAM + ZIL:
-
-`BEAM,beam.2miners.com:5252,fb5990d0ab7dd980f6480afea116a6337a799c2007470d2093db09b207e307ae0,{--cclk 1500 --moff 500}`
-
-`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1500 --moff 1500}`
-
-
 Remember you will see small gaps for the ZIL switch like the photo. That is completely normal
 
 # How to install the scritp from a Shell. First Pause the mining and Remember to change Group Config:
