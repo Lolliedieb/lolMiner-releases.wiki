@@ -190,46 +190,78 @@ We just need to add ZIL as coin like ZIL,_pool_,_wallet_,_{OC}_
 
 _Tested with Shardpool.io and crazypool, others pools need to be check. Remember for Nvidia OC, Drivers should be +520_
 
-That will mine KAS + ZIL:
+**That will mine KAS + ZIL:**
 
 `KAS,de.kaspa.herominers.com:1206,kaspa:qq55pn8xu2e46vcnmsqajrh2urhaarad3aa9jj02qal4ev4kv49evdqcp8pct,{--cclk 1740 --mclk 810 --coff 220}`
 
-`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1500 --moff 1500}`
+`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1500 --moff 1500 --coff 0}`
 
 ![image](https://user-images.githubusercontent.com/38668405/215288981-5eaf5665-6799-47ee-accd-2c43d51a92a1.png)
 
-That will mine NEXA + ZIL:
+HiveOS Import File:
+
+* [15799985_KASPA + ZIL + Shardpool.io.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10573660/15799985_KASPA.%2B.ZIL.%2B.Shardpool.io.zip)
+
+* [15755040_KASPA + ZIL - CrazyPool.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10573661/15755040_KASPA.%2B.ZIL.-.CrazyPool.zip)
+
+
+**That will mine NEXA + ZIL:**
 
 `NEXA,acc-pool.pw:16011,nexa:nqtsq5g5gxd0q7fpn3m97mp5rt9jc0v27kzvmph5qk4zhqvs,{--cclk 1500 --mclk 5000 --coff 200}`
 
-`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1500 --moff 1500}`
+`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1500 --moff 1500 --coff 0}`
 
 ![image](https://user-images.githubusercontent.com/38668405/215289097-49b5afad-e912-45b6-9299-a8e30c20c531.png)
 
+HiveOS Import File:
 
-That will mine FLUX + ZIL:
+* [15799985_NEXA + ZIL + Shardpool.io.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10573437/15799985_NEXA.%2B.ZIL.%2B.Shardpool.io.zip)
+
+* [15755040_NEXA+ZIL - CrazyPool.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10573438/15755040_NEXA%2BZIL.-.CrazyPool.zip)
+
+
+**That will mine FLUX + ZIL:**
 
 `FLUX,de.flux.herominers.com:1200,t1XVqNndKuCJyD2dF3Dfo9TAu69JoMaTf3S,{--cclk 1500 --mclk 5000 --coff 200}`
 
-`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1500 --moff 1500}`
+`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1500 --moff 1500 --coff 0}`
 
 ![image](https://user-images.githubusercontent.com/38668405/215289752-0a568224-6aa6-410d-bc54-beb74ea22f93.png)
 
-That will mine ERGO + ZIL:
+HiveOS Import File:
 
-`ERG,auto.richpool.pro:1557,9ej5D5F5f2MWG6qnXSsKWAutcd25ooZwuSxCV45cLHLNSoaQ87f,{--cclk 1500 --moff 1000}`
+* [15799985_FLUX + ZIL + Shardpool.io.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10573558/15799985_FLUX.%2B.ZIL.%2B.Shardpool.io.zip)
 
-`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1500 --moff 1500}`
+* [15755040_FLUX + ZIL - CrazyPool.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10573559/15755040_FLUX.%2B.ZIL.-.CrazyPool.zip)
+
+**That will mine ERGO + ZIL:**
+
+`ERG,de.ergo.herominers.com:1180,9ej5D5F5f2MWG6qnXSsKWAutcd25ooZwuSxCV45cLHLNSoaQ87f,{--cclk 1500 --moff 1000}`
+
+`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1500 --moff 1500 --coff 0}`
 
 ![image](https://user-images.githubusercontent.com/38668405/215290473-e1f41363-7aed-4c2f-a93f-0757dd31dfbf.png)
 
-That will mine BEAM + ZIL:
+HiveOS Import File:
+
+* [15799985_ERGO + ZIL + Shardpool.io.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10573491/15799985_ERGO.%2B.ZIL.%2B.Shardpool.io.zip)
+
+* [15755040_ERGO+ZIL - CrazyPool.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10573492/15755040_ERGO%2BZIL.-.CrazyPool.zip)
+
+**That will mine BEAM + ZIL:**
 
 `BEAM,beam.2miners.com:5252,fb5990d0ab7dd980f6480afea116a6337a799c2007470d2093db09b207e307ae0,{--cclk 1500 --moff 500}`
 
-`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1500 --moff 1500}`
+`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1500 --moff 1500 --coff 0}`
 
 ![image](https://user-images.githubusercontent.com/38668405/215290532-dc17f814-cf99-438e-a254-9638a85afb13.png)
+
+HiveOS Import File:
+
+* [15799985_BEAM + ZIL + Shardpool.io.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10573590/15799985_BEAM.%2B.ZIL.%2B.Shardpool.io.zip)
+
+* [15755040_BEAM + ZIL - CrazyPool.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10573591/15755040_BEAM.%2B.ZIL.-.CrazyPool.zip)
+
 
 Remember you will see small gaps for the ZIL switch like the photo. That is completely normal
 
