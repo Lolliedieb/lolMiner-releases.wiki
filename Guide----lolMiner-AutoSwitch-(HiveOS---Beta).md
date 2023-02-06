@@ -215,9 +215,9 @@ HiveOS Import File:
 
 HiveOS Import File:
 
-* [15799985_NEXA + ZIL + Shardpool.io.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10573437/15799985_NEXA.%2B.ZIL.%2B.Shardpool.io.zip)
+* [15799985_NEXA + ZIL + Shardpool.io.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10664905/15799985_NEXA.%2B.ZIL.%2B.Shardpool.io.zip)
 
-* [15755040_NEXA+ZIL - CrazyPool.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10573438/15755040_NEXA%2BZIL.-.CrazyPool.zip)
+* [15755040_NEXA+ZIL - CrazyPool.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10664906/15755040_NEXA%2BZIL.-.CrazyPool.zip)
 
 
 **That will mine FLUX + ZIL:**
