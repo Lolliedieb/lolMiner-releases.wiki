@@ -268,6 +268,20 @@ HiveOS Import File:
 
 * [15755040_BEAM + ZIL - CrazyPool.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10573591/15755040_BEAM.%2B.ZIL.-.CrazyPool.zip)
 
+**That will mine ALPH + ZIL:**
+
+`ALPH,de.alephium.herominers.com:1199,14ET7HF2XCDBYaKp2LuzPDQ4D8kStabzLNUsDJvFLffRW.%WORKER_NAME%,{--cclk 1410 --mclk 810 --coff 280}`
+
+`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1500 --moff 1500 --coff 0}`
+
+![image](https://user-images.githubusercontent.com/38668405/217949592-f8566c1b-fb88-44ba-b407-845154ac911f.png)
+
+
+HiveOS Import File:
+* [15755040_ALPH + ZIL - CrazyPool.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10701887/15755040_ALPH.%2B.ZIL.-.CrazyPool.zip)
+
+* [15799985_ALPH + ZIL + Shardpool.io.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10701888/15799985_ALPH.%2B.ZIL.%2B.Shardpool.io.zip)
+
 
 Remember you will see small gaps for the ZIL switch like the photo. That is completely normal
 
