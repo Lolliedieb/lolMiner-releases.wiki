@@ -51,6 +51,8 @@ Here is an example for BEAM,ERG,ETC,ETC+KAS,ETH,ETH+KAS,FLUX
 
 `FLUX,de.flux.herominers.com:1200,t1XVqNndKuCJyD2dF3Dfo9TAu69JoMaTf3S,280`
 
+* HiveOS Import File: [15862865_ALL COINS.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10700759/15862865_ALL.COINS.zip)
+
 
 Let's analyse a pair of lines:
 
@@ -157,6 +159,10 @@ Algo Nicehash(becareful with capital letters),pool of nicehash (we used ssl), yo
 `NH-ZelHash,ssl://zelhash.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,1800`
 
 `NH-Zhash,ssl://equihash.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,2000`
+
+* HiveOS Import File: [15862876_NICEHASH.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10700755/15862876_NICEHASH.zip)
+
+
 
 # **Power and Electricity Cost Example:**
 To add in the calculation Watts and Price of electricy we should write hashrate/watts/powerprice. In case is dual mining you only need to add it in the first hashrate, not need it to duplicate it. Some example will be like this:
