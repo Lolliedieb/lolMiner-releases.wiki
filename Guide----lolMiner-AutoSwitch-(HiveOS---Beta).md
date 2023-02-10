@@ -104,6 +104,7 @@ All possible algos at the moment are:
 * NH-Ethash
 * NH-Ethash+ALPH
 * NH-Ethash+KAS
+* NH-KHeavyHash
 * NH-ZelHash
 * NH-Zhash
 
