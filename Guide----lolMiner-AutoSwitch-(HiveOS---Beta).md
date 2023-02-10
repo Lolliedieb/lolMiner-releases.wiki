@@ -207,7 +207,7 @@ _Tested with Shardpool.io and crazypool, others pools need to be check. Remember
 
 `KAS,de.kaspa.herominers.com:1206,kaspa:qq55pn8xu2e46vcnmsqajrh2urhaarad3aa9jj02qal4ev4kv49evdqcp8pct,{--cclk 1740 --mclk 810 --coff 220}`
 
-`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1500 --moff 1500 --coff 0}`
+`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1350 --moff 1500 --coff 0}`
 
 ![image](https://user-images.githubusercontent.com/38668405/215288981-5eaf5665-6799-47ee-accd-2c43d51a92a1.png)
 
@@ -220,9 +220,9 @@ HiveOS Import File:
 
 **That will mine NEXA + ZIL:**
 
-`NEXA,acc-pool.pw:16011,nexa:nqtsq5g5gxd0q7fpn3m97mp5rt9jc0v27kzvmph5qk4zhqvs,{--cclk 1500 --mclk 5000 --coff 200}`
+`NEXA,acc-pool.pw:16011,nexa:nqtsq5g5gxd0q7fpn3m97mp5rt9jc0v27kzvmph5qk4zhqvs,{--cclk 1350 --mclk 5000 --coff 200}`
 
-`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1500 --moff 1500 --coff 0}`
+`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1350 --moff 1500 --coff 0}`
 
 ![image](https://user-images.githubusercontent.com/38668405/215289097-49b5afad-e912-45b6-9299-a8e30c20c531.png)
 
@@ -235,9 +235,9 @@ HiveOS Import File:
 
 **That will mine FLUX + ZIL:**
 
-`FLUX,de.flux.herominers.com:1200,t1XVqNndKuCJyD2dF3Dfo9TAu69JoMaTf3S,{--cclk 1500 --mclk 5000 --coff 200}`
+`FLUX,de.flux.herominers.com:1200,t1XVqNndKuCJyD2dF3Dfo9TAu69JoMaTf3S,{--cclk 1350 --mclk 5000 --coff 200}`
 
-`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1500 --moff 1500 --coff 0}`
+`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1350 --moff 1500 --coff 0}`
 
 ![image](https://user-images.githubusercontent.com/38668405/215289752-0a568224-6aa6-410d-bc54-beb74ea22f93.png)
 
@@ -249,9 +249,9 @@ HiveOS Import File:
 
 **That will mine ERGO + ZIL:**
 
-`ERG,de.ergo.herominers.com:1180,9ej5D5F5f2MWG6qnXSsKWAutcd25ooZwuSxCV45cLHLNSoaQ87f,{--cclk 1500 --moff 1000}`
+`ERG,de.ergo.herominers.com:1180,9ej5D5F5f2MWG6qnXSsKWAutcd25ooZwuSxCV45cLHLNSoaQ87f,{--cclk 1350 --moff 1000}`
 
-`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1500 --moff 1500 --coff 0}`
+`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1350 --moff 1500 --coff 0}`
 
 ![image](https://user-images.githubusercontent.com/38668405/215290473-e1f41363-7aed-4c2f-a93f-0757dd31dfbf.png)
 
@@ -263,9 +263,9 @@ HiveOS Import File:
 
 **That will mine BEAM + ZIL:**
 
-`BEAM,beam.2miners.com:5252,fb5990d0ab7dd980f6480afea116a6337a799c2007470d2093db09b207e307ae0,{--cclk 1500 --moff 500}`
+`BEAM,beam.2miners.com:5252,fb5990d0ab7dd980f6480afea116a6337a799c2007470d2093db09b207e307ae0,{--cclk 1350 --moff 500}`
 
-`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1500 --moff 1500 --coff 0}`
+`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1350 --moff 1500 --coff 0}`
 
 ![image](https://user-images.githubusercontent.com/38668405/215290532-dc17f814-cf99-438e-a254-9638a85afb13.png)
 
@@ -279,7 +279,7 @@ HiveOS Import File:
 
 `ALPH,de.alephium.herominers.com:1199,14ET7HF2XCDBYaKp2LuzPDQ4D8kStabzLNUsDJvFLffRW.%WORKER_NAME%,{--cclk 1410 --mclk 810 --coff 280}`
 
-`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1500 --moff 1500 --coff 0}`
+`ZIL,eu1-zil.shardpool.io:3333,zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f,{--cclk 1350 --moff 1500 --coff 0}`
 
 ![image](https://user-images.githubusercontent.com/38668405/217949592-f8566c1b-fb88-44ba-b407-845154ac911f.png)
 
