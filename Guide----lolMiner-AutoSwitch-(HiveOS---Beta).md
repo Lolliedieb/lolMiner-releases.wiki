@@ -162,11 +162,11 @@ Algo Nicehash(becareful with capital letters),pool of nicehash (we used ssl), yo
 
 `NH-KHeavyHash,ssl://kheavyhash.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,4000`
 
-* HiveOS Import File: 
-[15862876_NICEHASH.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10711331/15862876_NICEHASH.zip)
+* HiveOS Import File: [15862876_NICEHASH.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10711371/15862876_NICEHASH.zip)
 
-* HiveOS Import File + ZIL: 
-[15870132_NICEHASH+ZIL.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10711330/15870132_NICEHASH%2BZIL.zip)
+* HiveOS Import File + ZIL: [15870132_NICEHASH+ZIL.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10711372/15870132_NICEHASH%2BZIL.zip)
+
+
 
 
 
