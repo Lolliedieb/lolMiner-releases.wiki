@@ -193,7 +193,7 @@ To add in the calculation Watts and Price of electricy we should write hashrate/
 
 `ETHF,de.ethf.herominers.com:1204,0x7CC61882a1aC122E39Fa56451e3AAC52F9daDb84,401/535/0.1`
 
-`ETHF+ALPH,eth-de.ethf.herominers.com:1204,0x7CC61882a1aC122E39Fa56451e3AAC52F9daDb84,de.alephium.herominers.com:1199,18VSc5aofZqSaVNh88Ekbs5cyoWyBYWXAYScH8JNAXC4K,397,1.431/400/0.1`
+`ETHF+ALPH,eth-de.ethf.herominers.com:1204,0x7CC61882a1aC122E39Fa56451e3AAC52F9daDb84,de.alephium.herominers.com:1199,18VSc5aofZqSaVNh88Ekbs5cyoWyBYWXAYScH8JNAXC4K,397/400/0.1,1.431`
 
 `ETHF+KAS,eth-de.ethf.herominers.com:1204,0x7CC61882a1aC122E39Fa56451e3AAC52F9daDb84,pool.woolypooly.com:3112,kaspa:qzl08nu05y7qjxd4z539asuc56hmz9qkkl9rxhqyyxac7cyzdevqx359jw54g,397/800/0.1,2681`
 
