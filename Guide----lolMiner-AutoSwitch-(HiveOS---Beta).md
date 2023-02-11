@@ -153,19 +153,26 @@ Algo Nicehash(becareful with capital letters),pool of nicehash (we used ssl), yo
 
 `NH-Etchash,ssl://etchash.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,330`
 
+`NH-Etchash+KAS,ssl://etchash.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,ssl://kheavyhash.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,330,2000`
+
 `NH-Ethash,ssl://daggerhashimoto.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,330`
+
+`NH-Ethash+KAS,ssl://daggerhashimoto.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,ssl://kheavyhash.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,330,2000`
+
 
 `NH-Beam,ssl://beamv3.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,180`
 
 `NH-ZelHash,ssl://zelhash.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,1800`
 
-`NH-Zhash,ssl://equihash.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,2000`
+`NH-Zhash,ssl://equihash.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,1000`
 
 `NH-KHeavyHash,ssl://kheavyhash.auto.nicehash.com:443,3DX5Q3qAPQih9vHPzXQH7nexGAJLpnRKSB,4000`
 
-* HiveOS Import File: [15862876_NICEHASH.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10711371/15862876_NICEHASH.zip)
+* HiveOS Import File: [15862876_NICEHASH.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10712900/15862876_NICEHASH.zip)
 
-* HiveOS Import File + ZIL: [15870132_NICEHASH+ZIL.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10711372/15870132_NICEHASH%2BZIL.zip)
+
+* HiveOS Import File + ZIL: [15870132_NICEHASH+ZIL.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10712899/15870132_NICEHASH%2BZIL.zip)
+
 
 
 
