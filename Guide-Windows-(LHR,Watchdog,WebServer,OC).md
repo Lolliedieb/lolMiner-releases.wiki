@@ -1,7 +1,7 @@
 
 ### LHR : Update to Driver +522.25
 
-* Use always NVidia Driver **512.xx**, that are the best drivers, at the ones with more margin for the LHR
+* Use always NVidia Driver highger**522.25**, that are the best drivers that come unlock the LHR
 * Use lolMiner (end of the page) or MSI Afterburner or similar to adjust Memory, FAN and Power Limit
 * Recommended to use **LOCK Core** + Core Offset. 
 
