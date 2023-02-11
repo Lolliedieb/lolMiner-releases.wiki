@@ -1,0 +1,59 @@
+In this section we will try to explain how to use in Windows that Mod Switch to Mine Any lolMiner + ZIL.
+
+We should download the zip file and extract in the normal lolMiner folder. [zilminer.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10714323/zilminer.zip)
+
+The zip contains zilminer and algo+zil.bat, we just only need to edit that file. How is it configure it:
+
+### Mining Options Main Algo
+| Parameter | Description |
+| ------------- | ------------- |
+|  -a [ --algo ] arg           |          The algorithm to mine.  |
+|  -p [ --pool ] arg           |          Mining pool to mine on <br/> Format: <pool>:<port> |
+|  -u [ --user ] arg           |          Wallet or pool user account to mine on |
+|  --pass arg                  |          Pool user account password (Optional) |
+|  --tls arg                   |          Toggle TLS ("on" / "off") |
+|  --dns-over-https arg (=1)   |          Toggle dns over https. <br />0=default dns only <br />1=DoH with default dns as backup (default) <br />2=DNS over https enforced |
+|  --devices arg                |         The devices to mine on <br /> Values: ALL / AMD / NVIDIA or a comma separated list of incidences.|
+|  --apiport arg (=0)                |    The port the API will use |
+|  --ethstratum arg (=ETHPROXY)  |        Ethash stratum mode. Available options: ETHV1: EthereumStratum/1.0.0 (Nicehash) ETHPROXY: Ethereum Proxy |
+|  --worker arg (=eth1.0)        |        Separate worker name for Ethereum Proxy stratum mode. |
+|  --cclk arg (=*)  | The core clock used for the GPUs. Cards are separated with a comma. "*" can be used to skip a card. |
+|  --coff arg (=*)  | The core offset used for the GPUs. Cards are separated with a comma. "*" can be used to skip a card. |
+|  --mclk arg (=*)  | The memory clock only used for KASPA/ALPH to reduce Watts with value 810. "*" can be used to skip a card. |
+|  --moff arg (=*)  | The memory offset used for the GPUs. Cards are separated with a comma. "*" can be used to skip a card. |
+|  --pl arg (=*)  | The power limit used for the GPUs. Cards are separated with a comma. "*" can be used to skip a card. |
+|  --fan arg (=*)  | The % of the fan used for the GPUs. Cards are separated with a comma. "*" can be used to skip a card. |
+
+
+### Mining Options ZIL
+| Parameter | Description |
+| ------------- | ------------- |
+|  --zpool arg           |          Mining ZIL pool to mine on <br/> Format: <pool>:<port> |
+|  --zuser arg           |          Wallet ZIL or pool user account to mine on |
+|  --zpass arg                  |          Pool user account password (Optional) |
+|  --ztls arg                   |          Toggle TLS ("on" / "off") |
+|  --zcclk arg (=*)  | The core clock used for the GPUs. Cards are separated with a comma. "*" can be used to skip a card. |
+|  --zcoff arg (=*)  | The core offset used for the GPUs. Cards are separated with a comma. "*" can be used to skip a card. |
+|  --zmclk arg (=*)  | The memory clock only used for KASPA/ALPH to reduce Watts with value 810. "*" can be used to skip a card. |
+|  --zmoff arg (=*)  | The memory offset used for the GPUs. Cards are separated with a comma. "*" can be used to skip a card. |
+|  --zpl arg (=*)  | The power limit used for the GPUs. Cards are separated with a comma. "*" can be used to skip a card. |
+|  --zfan arg (=*)  | The % of the fan used for the GPUs. Cards are separated with a comma. "*" can be used to skip a card. |
+
+
+For example the algo+zil.bat file:
+
+`zilminer -a NEXA -p stratum-eu.rplant.xyz:7092 -u nexa:nqtsq5g5nlvdmvum0lny7tkm25c8vmmf56ft4mv7v0mdh6gp --cclk 1500 --zpool eu1-zil.shardpool.io:3333 --zuser zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f --zcclk 1500`
+
+That will mine NEXA to the pool stratum-eu.rplant.xyz:7092 and the wallet nexa:nqtsq5g5nlvdmvum0lny7tkm25c8vmmf56ft4mv7v0mdh6gp with a clock of 1500.
+And for ZIL will mine to eu1-zil.shardpool.io:3333 and the wallet is zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f  and the clock is another time 1500.
+
+Tips: 
+
+* In case you put --mclk 810 or --mclk 5000 for main algo, you should put --zmclk 7000 for 3060TI,3070... or 9250 for 3080/3090 to be sure it is unlocked the clock 810 or 5000
+* In case you put --coff xxx for main algo, you should put --zcoff 0 ti be sure it is restoted the clock
+* ZIL Pools:
+* > Shardpool.io just only Shardpool and zil wallet --zpool eu1-zil.shardpool.io:3333 --zuser zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f
+* > Crazypool.org just only Crazypool and zil wallet  --zpool eu.crazypool.org:5005 --zuser zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f
+* > Flexpool needs to add some extra information the pool and later the Wallet should be like ETC_WALLET/ZIL_WALLET --zpool etc-de.flexpool.io:4444 --zuser 0xdee61cb1d8729efe6ceb139d1eafd83da785b188/zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f
+
+
