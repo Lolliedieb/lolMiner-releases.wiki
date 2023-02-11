@@ -55,5 +55,5 @@ Tips:
 * > Shardpool.io just only Shardpool and zil wallet --zpool eu1-zil.shardpool.io:3333 --zuser zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f
 * > Crazypool.org just only Crazypool and zil wallet  --zpool eu.crazypool.org:5005 --zuser zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f
 * > Flexpool needs to add some extra information the pool and later the Wallet should be like ETC_WALLET/ZIL_WALLET --zpool etc-de.flexpool.io:4444 --zuser 0xdee61cb1d8729efe6ceb139d1eafd83da785b188/zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f
-
+* The miner will launch main algo until ZIL starts, stop the main algo, launch ZIL and return later to the main algo. Closing and starting the different lolMiner Windows.
 
