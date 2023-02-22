@@ -209,6 +209,9 @@ To add in the calculation Watts and Price of electricy we should write hashrate/
 # **ANY ALGO + ZIL Mining Example:**
 We just need to add ZIL as coin like ZIL,_pool_,_wallet_,_{OC}_
 
+![image](https://user-images.githubusercontent.com/38668405/220788146-21188c5e-71a4-4054-b5ea-ebe90c7863a4.png)
+
+
 _Tested with Shardpool.io and crazypool, others pools need to be check. Remember for Nvidia OC, Drivers should be +520_
 
 **That will mine KAS + ZIL:**
