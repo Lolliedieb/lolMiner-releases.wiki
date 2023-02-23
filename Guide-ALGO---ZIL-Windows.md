@@ -8,7 +8,7 @@ The zip contains zilminer and algo+zil.bat, we just only need to edit that file.
 | Parameter | Description |
 | ------------- | ------------- |
 |  -a [ --algo ] arg           |          The algorithm to mine.  |
-|  -p [ --pool ] arg           |          Mining pool to mine on <br/> Format: <pool>:<port> |
+|  -p [ --pool ] arg           |          Mining pool to mine on <br/> Format: `pool`:`port` or for SSL ssl://`pool`:`port` |
 |  -u [ --user ] arg           |          Wallet or pool user account to mine on |
 |  --pass arg                  |          Pool user account password (Optional) |
 |  --tls arg                   |          Toggle TLS ("on" / "off") |
