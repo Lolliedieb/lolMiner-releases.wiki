@@ -28,7 +28,7 @@ The zip contains zilminer and algo+zil.bat, we just only need to edit that file.
 ### Mining Options ZIL
 | Parameter | Description |
 | ------------- | ------------- |
-|  --zpool arg           |          Mining ZIL pool to mine on <br/> Format: <pool>:<port> |
+|  --zpool arg           |          Mining ZIL pool to mine on <br/> `pool`:`port` or for SSL ssl://`pool`:`port` |
 |  --zuser arg           |          Wallet ZIL or pool user account to mine on |
 |  --zpass arg                  |          Pool user account password (Optional) |
 |  --ztls arg                   |          Toggle TLS ("on" / "off") |
