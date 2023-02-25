@@ -1,6 +1,7 @@
 In this section we will try to explain how to use in Windows that Mod Switch to Mine Any lolMiner + ZIL.
 
-We should download the zip file and extract in the normal lolMiner folder. [zilminer.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10714323/zilminer.zip)
+We should download the zip file and extract in the normal lolMiner folder. [zilminer.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10832534/zilminer.zip)
+
 
 The zip contains zilminer and algo+zil.bat, we just only need to edit that file. How is it configure it:
 
