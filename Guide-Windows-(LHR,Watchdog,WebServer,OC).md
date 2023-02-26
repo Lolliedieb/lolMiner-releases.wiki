@@ -55,6 +55,19 @@ You can also use the Windows GUI to update your Bats file and OC.
 
 [lolMinerGUIv.1.0.4.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10834739/lolMinerGUIv.1.0.4.zip)
 
+Support for NVIDIA and AMD.
+
+Limitations:
+
+Nvidia:
+
+ - MCLK lower than 5000 will only apply to Ampere and ADA  GPUs.
+
+AMD : 
+- Navis will not allow Memory Voltage
+- Big Navis will not allow Core Voltage and Memory Voltage
+- Power Limit works in Offset, depending each GPU from -20 to 20. 
+
 Old:
 [lolMinerGUI.1.0.2a.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10166829/lolMinerGUI.1.0.2a.zip)
 
