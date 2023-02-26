@@ -49,7 +49,7 @@ You need to use the parameters of the miners. It works with these commands:
 A * value will skip the GPU
 
 
-###Windows GUI
+### Windows GUI
 
 You can also use the Windows GUI to update your Bats file and OC.
 
