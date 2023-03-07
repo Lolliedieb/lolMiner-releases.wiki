@@ -5,16 +5,15 @@ We should download the zip file and extract in the normal lolMiner folder.
 Windows: New 1.0.0 [zilminer.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10901978/zilminer.zip)
 
 Linux/mmpOS/HiveOS: https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.69/lolminer-1.69.ZIL.tar.gz
-HiveOS:
-![image](https://user-images.githubusercontent.com/38668405/223444105-5cb880b4-8ad4-41d3-bac1-35ddd2e0a204.png)
-
 
 mmpOS:
 
 ![image](https://user-images.githubusercontent.com/38668405/223448605-80bbc77b-335a-4d7b-9e20-35256793b8b9.png)
 ![image](https://user-images.githubusercontent.com/38668405/223448520-4c59cac3-1b46-4d2c-963b-c4f8b3f66301.png)
 
+HiveOS:
 
+![image](https://user-images.githubusercontent.com/38668405/223444105-5cb880b4-8ad4-41d3-bac1-35ddd2e0a204.png)
 
 The Windows zip contains zilminer and algo+zil.bat, we just only need to edit that file. How is it configure it:
 
