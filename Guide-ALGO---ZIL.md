@@ -4,7 +4,7 @@ We should download the zip file and extract in the normal lolMiner folder.
 
 Windows: New 1.0.0 [zilminer.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10913147/zilminer.zip)
 
-Linux/mmpOS/HiveOS: https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.69/lolminer-1.69.ZIL.tar.gz
+Linux/mmpOS/HiveOS: https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.70/lolminer-1.70.ZIL.tar.gz
 
 mmpOS:
 
