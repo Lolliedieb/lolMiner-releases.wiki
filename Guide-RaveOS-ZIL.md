@@ -1,10 +1,18 @@
 Installing Custom Mining:
 
+Select Custom Mining, the File is RaveOSZIL:
+
 ![image](https://user-images.githubusercontent.com/38668405/224489808-1cf0614c-2dd5-4745-b6f6-6895d43b4025.png)
+
+Accept the File:
 
 ![image](https://user-images.githubusercontent.com/38668405/224489864-175bf8a5-ac7a-4a5b-b29a-e6a7a604618e.png)
 
+Check is installed:
+
 ![image](https://user-images.githubusercontent.com/38668405/224489916-ab122c6e-4108-448a-8e91-68fc1c899cd5.png)
+
+Now time to configure it in RaveOS:
 
 ![image](https://user-images.githubusercontent.com/38668405/224489982-d416bdf3-10c7-4669-90fa-bc16a2711627.png)
 
@@ -12,7 +20,7 @@ Installing Custom Mining:
 
 ![image](https://user-images.githubusercontent.com/38668405/224490090-c8a781d2-548f-4c4f-a688-92cb93efc59d.png)
 
-For Main ALGO OC:
+### For Main ALGO OC:
 | Parameter | Description |
 | ------------- | ------------- |
 |  --cclk arg (=*)  | The core clock used for the GPUs. Cards are separated with a comma. "*" can be used to skip a card. |
