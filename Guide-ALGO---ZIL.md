@@ -45,6 +45,7 @@ The Windows zip contains zilminer and algo+zil.bat, we just only need to edit th
 |  --zpool arg           |          Mining ZIL pool to mine on <br/> `pool`:`port` or for SSL ssl://`pool`:`port` |
 |  --zuser arg           |          Wallet ZIL or pool user account to mine on |
 |  --zpass arg                  |          Pool user account password (Optional) |
+|  --zzil arg                   |          A ZIL Wallet  when mining in Flexpool.io or K1-Pool|
 |  --ztls arg                   |          Toggle TLS ("on" / "off") |
 |  --zcclk arg (=*)  | The core clock used for the GPUs. Cards are separated with a comma. "*" can be used to skip a card. |
 |  --zcoff arg (=*)  | The core offset used for the GPUs. Cards are separated with a comma. "*" can be used to skip a card. |
