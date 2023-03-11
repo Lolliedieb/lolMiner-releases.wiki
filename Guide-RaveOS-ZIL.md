@@ -1,6 +1,6 @@
 Installing Custom Mining:
 
-Select Custom Mining, the File is RaveOSZIL:
+Select Custom Mining, the File is RaveOSZIL: [lolminer-1.70.RaveOSZIL.zip](https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.70/lolminer-1.70.RaveOSZIL.zip)
 
 ![image](https://user-images.githubusercontent.com/38668405/224489808-1cf0614c-2dd5-4745-b6f6-6895d43b4025.png)
 
