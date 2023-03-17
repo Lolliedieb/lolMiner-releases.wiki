@@ -2,7 +2,8 @@ In this section we will try to explain how to use in Windows that Mod Switch to 
 
 We should download the zip file and extract in the normal lolMiner folder. 
 
-Windows: New 1.70 [zilminer.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10945208/zilminer.zip)
+Windows: New 1.70 [zilminer.zip](https://github.com/Lolliedieb/lolMiner-releases/files/11001514/zilminer.zip)
+
 
 
 Linux/mmpOS/HiveOS: https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.70/lolminer-1.70.ZIL.tar.gz
