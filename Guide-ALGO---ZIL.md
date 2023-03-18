@@ -6,7 +6,7 @@ Windows: New 1.70 [zilminer.zip](https://github.com/Lolliedieb/lolMiner-releases
 
 
 
-Linux/mmpOS/HiveOS: https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.70/lolminer-1.70.ZIL.tar.gz
+Linux/mmpOS/HiveOS: https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.71/lolminer-1.71.ZIL.tar.gz
 
 mmpOS:
 
