@@ -2,7 +2,8 @@ In this section we will try to explain how to use in Windows that Mod Switch to 
 
 We should download the zip file and extract in the normal lolMiner folder. 
 
-Windows: New 1.71 [zilminer.zip](https://github.com/Lolliedieb/lolMiner-releases/files/11009884/zilminer.zip)
+Windows: New 1.72 :  [lolzil.zip](https://github.com/Lolliedieb/lolMiner-releases/files/11075476/lolzil.zip)
+
 
 
 Linux/mmpOS/HiveOS: https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.72/lolminer-1.72.ZIL.tar.gz
@@ -16,7 +17,7 @@ HiveOS:
 
 ![image](https://user-images.githubusercontent.com/38668405/223444105-5cb880b4-8ad4-41d3-bac1-35ddd2e0a204.png)
 
-The Windows zip contains zilminer and algo+zil.bat, we just only need to edit that file. How is it configure it:
+The Windows zip contains lolzil and algo+zil.bat, we just only need to edit that file. How is it configure it:
 
 ### Mining Options Main Algo
 | Parameter | Description |
@@ -57,7 +58,7 @@ The Windows zip contains zilminer and algo+zil.bat, we just only need to edit th
 
 For example the algo+zil.bat file:
 
-`zilminer -a NEXA -p stratum-eu.rplant.xyz:7092 -u nexa:nqtsq5g5nlvdmvum0lny7tkm25c8vmmf56ft4mv7v0mdh6gp --cclk 1500 --zpool eu1-zil.shardpool.io:3333 --zuser zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f --zcclk 1500`
+`lolzil -a NEXA -p stratum-eu.rplant.xyz:7092 -u nexa:nqtsq5g5nlvdmvum0lny7tkm25c8vmmf56ft4mv7v0mdh6gp --cclk 1500 --zpool eu1-zil.shardpool.io:3333 --zuser zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f --zcclk 1500`
 
 That will mine NEXA to the pool stratum-eu.rplant.xyz:7092 and the wallet nexa:nqtsq5g5nlvdmvum0lny7tkm25c8vmmf56ft4mv7v0mdh6gp with a clock of 1500.
 And for ZIL will mine to eu1-zil.shardpool.io:3333 and the wallet is zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f  and the clock is another time 1500.
