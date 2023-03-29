@@ -207,6 +207,7 @@ To add in the calculation Watts and Price of electricy we should write hashrate/
 `FLUX,de.flux.herominers.com:1200,t1XVqNndKuCJyD2dF3Dfo9TAu69JoMaTf3S,280/700/0.1`
 
 # **ANY ALGO + ZIL Mining Example:**
+
 We just need to add ZIL as coin like ZIL,_pool_,_wallet_,_{OC}_
 
 ![image](https://user-images.githubusercontent.com/38668405/220788146-21188c5e-71a4-4054-b5ea-ebe90c7863a4.png)
@@ -214,7 +215,7 @@ We just need to add ZIL as coin like ZIL,_pool_,_wallet_,_{OC}_
 
 _Tested with Shardpool.io and crazypool, others pools need to be check. Remember for Nvidia OC, Drivers should be +520_
 
-**That will mine KAS + ZIL:**
+**That will mine KAS + ZIL:** (Note: AMD will be automaticly in low Mode Watts until ZIL Window)
 
 `KAS,de.kaspa.herominers.com:1206,kaspa:qq55pn8xu2e46vcnmsqajrh2urhaarad3aa9jj02qal4ev4kv49evdqcp8pct,{--cclk 1740 --mclk 810 --coff 220}`
 
@@ -229,7 +230,7 @@ HiveOS Import File:
 * [15755040_KASPA + ZIL - CrazyPool.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10573661/15755040_KASPA.%2B.ZIL.-.CrazyPool.zip)
 
 
-**That will mine NEXA + ZIL:**
+**That will mine NEXA + ZIL:** (Note: AMD will be automaticly in low Mode Watts until ZIL Window)
 
 `NEXA,acc-pool.pw:16011,nexa:nqtsq5g5gxd0q7fpn3m97mp5rt9jc0v27kzvmph5qk4zhqvs,{--cclk 1350 --mclk 5000 --coff 200}`
 
