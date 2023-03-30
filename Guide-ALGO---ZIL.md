@@ -38,7 +38,7 @@ The Windows zip contains lolzil and algo+zil.bat, we just only need to edit that
 |  --moff arg (=*)  | The memory offset used for the GPUs. Cards are separated with a comma. "*" can be used to skip a card. |
 |  --pl arg (=*)  | The power limit used for the GPUs. Cards are separated with a comma. "*" can be used to skip a card. |
 |  --fan arg (=*)  | The % of the fan used for the GPUs. Cards are separated with a comma. "*" can be used to skip a card. |
-|  --memamd arg  | Select the Memory Mode for the main algo to reduce watts --memamd 0 for KASPA and --memamd 1 for NEXA |
+|  --memamd arg  | Select the Memory Mode for the main algo to reduce watts only for lolzil:  `--memamd 0` for KASPA `--memamd 1` for NEXA |
 
 
 ### Mining Options ZIL
