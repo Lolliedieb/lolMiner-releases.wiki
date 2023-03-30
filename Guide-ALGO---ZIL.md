@@ -64,6 +64,22 @@ For example the algo+zil.bat file:
 That will mine NEXA to the pool stratum-eu.rplant.xyz:7092 and the wallet nexa:nqtsq5g5nlvdmvum0lny7tkm25c8vmmf56ft4mv7v0mdh6gp with a clock of 1500.
 And for ZIL will mine to eu1-zil.shardpool.io:3333 and the wallet is zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f  and the clock is another time 1500.
 
+For example the extraparameters in HiveOS **KAS+ZIL for AMD**:
+
+`--memamd 0 --zpool eu1-zil.shardpool.io:3333 --zuser zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f`
+
+![image](https://user-images.githubusercontent.com/38668405/228800743-e331a7f1-0601-4866-a105-b6c2370c456e.png)
+
+
+
+For example the extraparameters in HiveOS **NEXA+ZIL for AMD** :
+
+`--memamd 1 --zpool eu1-zil.shardpool.io:3333 --zuser zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f`
+
+![image](https://user-images.githubusercontent.com/38668405/228800579-5f8a9703-6133-41d9-b566-62f11137f06b.png)
+
+
+
 Tips: 
 
 * In case you put --mclk 810 or --mclk 5000 for main algo, you should put --zmclk 7000 for 3060TI,3070... or 9250 for 3080/3090 to be sure it is unlocked the clock 810 or 5000
