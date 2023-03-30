@@ -38,7 +38,7 @@ The Windows zip contains lolzil and algo+zil.bat, we just only need to edit that
 |  --moff arg (=*)  | The memory offset used for the GPUs. Cards are separated with a comma. "*" can be used to skip a card. |
 |  --pl arg (=*)  | The power limit used for the GPUs. Cards are separated with a comma. "*" can be used to skip a card. |
 |  --fan arg (=*)  | The % of the fan used for the GPUs. Cards are separated with a comma. "*" can be used to skip a card. |
-|  --memamd arg  | Select the Memory Mode for the main algo to reduce watts only for lolzil:  `--memamd 0` for KASPA `--memamd 1` for NEXA |
+|  --memamd arg  | Select the Memory Mode for the main algo to reduce watts only for lolzil in HiveOS other OS don't need it:  `--memamd 0` for KASPA `--memamd 1` for NEXA |
 
 
 ### Mining Options ZIL
@@ -74,4 +74,5 @@ Tips:
 * > Flexpool needs to add some extra information the pool and later the Wallet should be like ETC_WALLET/ZIL_WALLET --zpool etc-de.flexpool.io:4444 --zuser 0xdee61cb1d8729efe6ceb139d1eafd83da785b188/zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f --zzil zil12udfg3u8tplknlta9rfjwnf9hdpr7svk2rvl2f
 * > K1 Pool need some extra information --zpool etc-de.flexpool.io:4444 --zuser K1Pool_USER --zzil ZIL_WALLET
 * The miner will launch main algo until ZIL starts, stop the main algo, launch ZIL and return later to the main algo. Closing and starting the different lolMiner Windows.
+* To reupdate miner in HiveOS : `miner stop && rm /hive/miners/custom/downloads/* && rm -r /hive/miners/custom/lolminer && miner start`
 
