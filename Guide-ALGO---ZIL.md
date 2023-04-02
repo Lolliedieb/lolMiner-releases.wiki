@@ -13,7 +13,8 @@ mmpOS:
 
 HiveOS:
 
-![image](https://user-images.githubusercontent.com/38668405/223444105-5cb880b4-8ad4-41d3-bac1-35ddd2e0a204.png)
+![image](https://user-images.githubusercontent.com/38668405/229347409-09f925c6-912e-4855-8ef7-b2b34ce59708.png)
+
 
 The Windows zip contains lolzil and algo+zil.bat, we just only need to edit that file. How is it configure it:
 
