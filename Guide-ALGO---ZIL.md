@@ -39,6 +39,14 @@ The Windows zip contains lolzil and algo+zil.bat, we just only need to edit that
 |  --pl arg (=*)  | The power limit used for the GPUs. Cards are separated with a comma. "*" can be used to skip a card. |
 |  --fan arg (=*)  | The % of the fan used for the GPUs. Cards are separated with a comma. "*" can be used to skip a card. |
 |  --memamd arg  | Select the Memory Mode for the main algo to reduce watts only for lolzil in HiveOS other OS don't need it:  `--memamd 0` for KASPA `--memamd 1` for NEXA |
+### Algorithm Split Options & Dual Mining Options:
+Parameter | Description
+| ------------- | ------------- |
+|  --dualmode arg (=none)    |            Dual mode used. Allowed options: none, zil, zilEx, eth, etc, D-SPLIT, KASPADUAL, ALEPHDUAL,... |
+|  --dualpool arg             |           Pool configuration for extra connection, Format <pool>:<port> |
+|  --dualuser arg             |           Username or wallet address for the extra connection |
+|  --dualpass arg              |          Password for the extra connection (Optional) |
+|  --dualfactor arg          |           Solver will be dualfactor * Eth/Etc hash rate. So for example if the factor is 25 and the Eth hash rate is 59.5 mh/s, then the dual hash rate will be 25 times 59.5 mh/s = 1487,5 mh/s. The maximum dual factor at the moment is 64, a value of 0 will disable dual mining on the GPU |
 
 
 ### Mining Options ZIL
