@@ -1,7 +1,6 @@
 ## English:
 * [lolMiner Basic usage ](https://github.com/Lolliedieb/lolMiner-releases/wiki/lolMiner-Basic-usage-(English))
 * [lolMiner Extra Parameters](https://github.com/Lolliedieb/lolMiner-releases/wiki/lolMiner-Extra-Parameters-(English)) 
-* [TON Pools + Guide Links](https://github.com/Lolliedieb/lolMiner-releases/wiki/TON-Pools---Guide-link)
 * [Dual & Split mining options from 1.43](https://github.com/Lolliedieb/lolMiner-releases/wiki/lolMiner-1.43-dual-and-split-mining-options)
 * [Guide to configure Dual Mining ETH/ETC/UBQH + ALPH](https://github.com/Lolliedieb/lolMiner-releases/wiki/Example-to-configure-Dual-Mining-ETH-ETC-UBQHASH-ALPH)
 * [Guide to configure Dual Mining ETH/ETC/UBQH + KASPA](https://github.com/Lolliedieb/lolMiner-releases/wiki/Guide-to-configure-Dual-Mining-ETH-ETC-UBQH---KASPA)
@@ -26,7 +25,6 @@ Many thanks for using lolMiner
 ## Español:
 * [lolMiner uso básico](https://github.com/Lolliedieb/lolMiner-releases/wiki/lolMiner-uso-b%C3%A1sico-(Espa%C3%B1ol))
 * [lolMiner parámetros Extra ](https://github.com/Lolliedieb/lolMiner-releases/wiki/lolMiner-Par%C3%A1metros-Extra-(Espa%C3%B1ol))
-* [TON Pools + Guia Links](https://github.com/Lolliedieb/lolMiner-releases/wiki/TON-Pools---Guia-link)
 * [Modo dual & modo split 1.43](https://github.com/Lolliedieb/lolMiner-releases/wiki/lolMiner-1.43-Opciones-de-Mineria-Dual-y-en-Split)
 * [Guía para configurar Dual Mining ETH/ETC/UBQH + ALPH](https://github.com/Lolliedieb/lolMiner-releases/wiki/Gu%C3%ADa-para-configurar-Dual-Mining-ETH-ETC-UBQH---ALPH)
 * [Guía para configurar Dual Mining ETH/ETC/UBQH + TON](https://github.com/Lolliedieb/lolMiner-releases/wiki/Guia-configurar-Dual-Mining-ETH-ETC-UBQHASH-TON)
