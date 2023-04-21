@@ -93,6 +93,7 @@ All possible algos at the moment are:
 * ETHW+KAS
 * FLUX
 * GRIN
+* IRON
 * KAS
 * MWC
 * NEXA
