@@ -7,7 +7,7 @@ Windows: New 1.75 (1.0.6) : [lolzil.zip](https://github.com/Lolliedieb/lolMiner-
 
 
 
-Linux/mmpOS/HiveOS: https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.75/lolminer-1.75.ZIL.tar.gz
+Linux/mmpOS/HiveOS: https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.76/lolminer-1.76.ZIL.tar.gz
 
 mmpOS:
 
