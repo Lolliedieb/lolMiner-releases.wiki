@@ -6,7 +6,7 @@ The script has to be loaded as Custom Miner in HiveOS, you can select the coin o
 
 Now you have to enter in Setup Miner Config go to Installation URL and write:
 
-https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.76a/lolminer-1.76a.SwitchHiveOS.tar.gz
+https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.77b/lolminer-1.77b.SwitchHiveOS.tar.gz
 
 That will automatic write lolminer in miner name, the file URL is the included in this guide at the end, we will included in releases after testing.
 
@@ -108,6 +108,8 @@ All possible algos at the moment are:
 * NH-KHeavyHash
 * NH-ZelHash
 * NH-Zhash
+* RTH
+* RXD
 
 Note: ALPH is in GHs.
 
