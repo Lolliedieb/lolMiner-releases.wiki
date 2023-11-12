@@ -108,8 +108,13 @@ All possible algos at the moment are:
 * NH-KHeavyHash
 * NH-ZelHash
 * NH-Zhash
+* OCTA
+* OCTA+ALPH
 * RTH
 * RXD
+* XPB
+* XPB+ALPH
+* ZIL
 
 Note: ALPH is in GHs.
 
