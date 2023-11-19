@@ -40,7 +40,9 @@ The Windows zip contains lolzil and algo+zil.bat, we just only need to edit that
 |  --moff arg (=*)  | The memory offset used for the GPUs. Cards are separated with a comma. "*" can be used to skip a card. |
 |  --pl arg (=*)  | The power limit used for the GPUs. Cards are separated with a comma. "*" can be used to skip a card. |
 |  --fan arg (=*)  | The % of the fan used for the GPUs. Cards are separated with a comma. "*" can be used to skip a card. |
-|  --memamd arg  | Select the Memory Mode for the main algo to reduce watts only for lolzil in HiveOS other OS don't need it:  `--memamd 0` for KASPA `--memamd 1` for NEXA |
+|  --memamd arg  | Select the Memory Mode for the main algo to reduce watts only for lolzil in HiveOS other OS don't need it:  `--memamd 0` for RXD `--memamd 1` for NEXA |
+|  --zsmos 1 | When running lolzil in Ubuntu, that needs ./ |
+
 ### Algorithm Split Options & Dual Mining Options:
 Parameter | Description
 | ------------- | ------------- |
