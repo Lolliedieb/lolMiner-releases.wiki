@@ -53,7 +53,8 @@ A * value will skip the GPU
 
 You can also use the Windows GUI to update your Bats file and OC.
 
-[lolMinerGUIv.1.0.4.zip](https://github.com/Lolliedieb/lolMiner-releases/files/10834739/lolMinerGUIv.1.0.4.zip)
+
+[lolMinerGUIv.1.0.5.zip](https://github.com/Lolliedieb/lolMiner-releases/files/13479371/lolMinerGUIv.1.0.5.zip)
 
 Support for NVIDIA and AMD.
 
