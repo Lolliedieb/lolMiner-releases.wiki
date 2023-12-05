@@ -10,7 +10,7 @@ Windows: New 1.78a (1.1.0) :
 
 
 
-Linux/mmpOS/HiveOS: https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.78/lolminer-1.78.ZIL.tar.gz
+Linux/mmpOS/HiveOS: https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.78a/lolminer-1.78a.ZIL.tar.gz
 
 mmpOS:
 
