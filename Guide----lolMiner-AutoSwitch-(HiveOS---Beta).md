@@ -95,6 +95,7 @@ All possible algos at the moment are:
 * GRIN
 * IRON
 * KAS
+* KLS
 * MWC
 * NEXA
 * NH-Autolykos
@@ -111,6 +112,10 @@ All possible algos at the moment are:
 * OCTA
 * OCTA+ALPH
 * RTH
+* RTH+ALPH
+* RTH+IRON
+* RTH+KLS
+* RTH+RXD
 * RXD
 * XPB
 * XPB+ALPH
