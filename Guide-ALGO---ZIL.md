@@ -42,7 +42,7 @@ The Windows zip contains lolzil and algo+zil.bat, we just only need to edit that
 |  --fan arg (=*)  | The % of the fan used for the GPUs. Cards are separated with a comma. "*" can be used to skip a card. |
 |  --memamd arg  | Select the Memory Mode for the main algo to reduce watts only for lolzil in HiveOS other OS don't need it:  `--memamd 0` for RXD `--memamd 1` for NEXA |
 |  --zsmos  | When running lolzil in Ubuntu, that needs ./ |
-|  --zil-test  | When running a ZIL TEST for OCs |
+|  --zil-test  | When running a ZIL TEST for OCs takes 90s to change Algos |
 
 ### Algorithm Split Options & Dual Mining Options:
 Parameter | Description
