@@ -6,7 +6,7 @@ We want to add here the lolMiner Bridge Pyrin v1.0.0
 
 Recommended to add always Worker Name to the rig, the easy way to do it is:
 
-pyrin:wallet.workername
+# pyrin:wallet.workername
 
 You should edit the: config.yaml
 
