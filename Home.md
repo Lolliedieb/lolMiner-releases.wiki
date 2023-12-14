@@ -1,6 +1,7 @@
 ## English:
 * [lolMiner Basic usage ](https://github.com/Lolliedieb/lolMiner-releases/wiki/lolMiner-Basic-usage-(English))
 * [lolMiner Extra Parameters](https://github.com/Lolliedieb/lolMiner-releases/wiki/lolMiner-Extra-Parameters-(English)) 
+* [lolMiner Bridge Pyrin] (https://github.com/Lolliedieb/lolMiner-releases/wiki/Bridge-for-Pyrin-to-mine-to-the-Node)
 * [Dual & Split mining options from 1.43](https://github.com/Lolliedieb/lolMiner-releases/wiki/lolMiner-1.43-dual-and-split-mining-options)
 * [Guide to configure Dual Mining ETH/ETC/UBQH + ALPH](https://github.com/Lolliedieb/lolMiner-releases/wiki/Example-to-configure-Dual-Mining-ETH-ETC-UBQHASH-ALPH)
 * [Guide to configure Dual Mining ETH/ETC/UBQH + KASPA](https://github.com/Lolliedieb/lolMiner-releases/wiki/Guide-to-configure-Dual-Mining-ETH-ETC-UBQH---KASPA)
