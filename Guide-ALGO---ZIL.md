@@ -2,7 +2,8 @@ In this section we will try to explain how to use in Windows that Mod Switch to 
 
 We should download the zip file and extract in the normal lolMiner folder. 
 
-Windows: New 1.81 (1.2.1) :[lolzil.zip](https://github.com/Lolliedieb/lolMiner-releases/files/13701417/lolzil.zip)
+Windows: New 1.82a (1.2.2) : [lolzil.zip](https://github.com/Lolliedieb/lolMiner-releases/files/13969715/lolzil.zip)
+
 
 
 
