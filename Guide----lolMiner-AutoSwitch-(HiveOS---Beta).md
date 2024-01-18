@@ -111,10 +111,12 @@ All possible algos at the moment are:
 * NH-Zhash
 * OCTA
 * OCTA+ALPH
+* PYI
 * RTH
 * RTH+ALPH
 * RTH+IRON
 * RTH+KLS
+* RTH+PYI
 * RTH+RXD
 * RXD
 * XPB
