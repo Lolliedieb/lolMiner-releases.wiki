@@ -5,7 +5,7 @@ We should download the zip file and extract in the normal lolMiner folder.
 Windows: New 1.82a (1.2.2) : [lolzil.zip](https://github.com/Lolliedieb/lolMiner-releases/files/13969792/lolzil.zip)
 
 
-Linux/mmpOS/HiveOS: https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.82/lolminer-1.82.ZIL.tar.gz
+Linux/mmpOS/HiveOS: https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.83/lolminer-1.83.ZIL.tar.gz
 
 mmpOS:
 
