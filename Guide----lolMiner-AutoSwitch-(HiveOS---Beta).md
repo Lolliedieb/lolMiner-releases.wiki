@@ -78,9 +78,19 @@ All possible algos at the moment are:
 
 * AE
 * ALPH
+* AVS
+* AVS+ALPH
 * BEAM
 * BTG
+* BTN
+* BTN+ALPH
+* CAU
+* CAU+ALPH
+* CLO 
+* CLO+ALPH
 * CTXC
+* DOGETHER
+* DOGETHER+ALPH
 * ERG
 * ETC
 * ETC+ALPH
@@ -94,6 +104,8 @@ All possible algos at the moment are:
 * FLUX
 * GRIN
 * IRON
+* LRS
+* LRS+ALPH
 * KAS
 * KLS
 * MWC
@@ -112,12 +124,12 @@ All possible algos at the moment are:
 * OCTA
 * OCTA+ALPH
 * PYI
-* RTH
-* RTH+ALPH
-* RTH+IRON
-* RTH+KLS
-* RTH+PYI
-* RTH+RXD
+* HYPRA
+* HYPRA+ALPH
+* HYPRA+IRON
+* HYPRA+KLS
+* HYPRA+PYI
+* HYPRA+RXD
 * RXD
 * XPB
 * XPB+ALPH
