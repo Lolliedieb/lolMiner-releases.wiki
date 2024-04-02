@@ -37,7 +37,7 @@ CTRL + UP / CTRL + DOWN: increase/decrease the frequency of the selected dot by 
 
 **Manually**: That will work for _Linux_ and _Windows 10_ `nvidia-smi -i $GPU -lgc $VALUE`
 
-Values: 
+lolMiner Recommnended Values: 
 | GPU        | Range       | 
 | ------------- |:-------------:| 
 | 1660s | 1020 - 1080 |
