@@ -43,7 +43,10 @@ To configure as a custom miner de Ton Bridge, you can add in EXTRA CONFIG ARGUME
 ![image](https://github.com/Lolliedieb/lolMiner-releases/assets/38668405/1f762916-616a-44b6-b6d7-6ebb0a59d1c1)
 
 
-Files of TON Bridge
+Files of TON Bridge:
+
+[tonbridge-1.0.tar.gz](https://github.com/Lolliedieb/lolMiner-releases/files/15049155/tonbridge-1.0.tar.gz)
+
 
 
 mmpOS JSON Profile for the TONBRIDGE (Many thanks to the great team of mmpOS): 
