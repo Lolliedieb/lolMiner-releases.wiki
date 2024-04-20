@@ -48,6 +48,10 @@ Files of TON Bridge:
 [tonbridge-1.0.tar.gz](https://github.com/Lolliedieb/lolMiner-releases/files/15049155/tonbridge-1.0.tar.gz)
 
 
+Flightsheet for HiveOS:
+[19462824_CHAPAS SOLO.json](https://github.com/Lolliedieb/lolMiner-releases/files/15049182/19462824_CHAPAS.SOLO.json)
+
+
 
 mmpOS JSON Profile for the TONBRIDGE (Many thanks to the great team of mmpOS): 
 [export_Tonbridge-chapas.json](https://github.com/Lolliedieb/lolMiner-releases/files/15048283/export_Tonbridge-chapas.json)
