@@ -40,7 +40,8 @@ To configure as a custom miner de Ton Bridge, you can add in EXTRA CONFIG ARGUME
 `SEED=word1 word2 ... until the 24`
 `TONAPI_TOKEN=API_TOKEN_FROM_TONCONSOLE.COM`
 
-![image](https://github.com/Lolliedieb/lolMiner-releases/assets/38668405/520d04c3-e5ae-433a-9aba-f1e1db271e91)
+![image](https://github.com/Lolliedieb/lolMiner-releases/assets/38668405/1f762916-616a-44b6-b6d7-6ebb0a59d1c1)
+
 
 Files of TON Bridge
 
