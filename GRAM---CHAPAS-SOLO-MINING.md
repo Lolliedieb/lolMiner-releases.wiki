@@ -1,18 +1,6 @@
 We will try to explain how to mine solo GRAM or CHAPAS or any other TON POW Coin.
 
-You will need to run the tonbridge compilation, there it a **start.sh ** file that run all the solution. You will need to edit the givers. At the moment of this document we have 100 and 1000 Givers in CHAPAS and 100 Givers GRAM.
-
-Givers for CHAPAS:
-
-https://github.com/ChipiCoin/ChipiCoinGpuMiner/blob/main/givers.js
-https://github.com/ChipiCoin/ChipiCoinGpuMiner/blob/main/givers.ts
-
-Givers of GRAM:
-
-https://github.com/TrueCarry/JettonGramGpuMiner/blob/main/givers.js
-https://github.com/TrueCarry/JettonGramGpuMiner/blob/main/givers.ts
-
-In case you want to mine another POW Coin just update your givers.
+You will need to run the tonbridge compilation, there it a **start.sh ** file that run all the solution. 
 
 In start you will see something like that. Edit the value givers to select 100 or 1000
 
@@ -61,3 +49,16 @@ mmpOS JSON Profile for the TONBRIDGE (Many thanks to the great team of mmpOS):
 [export_Tonbridge-chapas.json](https://github.com/Lolliedieb/lolMiner-releases/files/15048283/export_Tonbridge-chapas.json)
 
 
+At the moment of this document we have 100 and 1000 Givers in CHAPAS and 100 Givers GRAM.
+
+Givers for CHAPAS:
+
+https://github.com/ChipiCoin/ChipiCoinGpuMiner/blob/main/givers.js
+https://github.com/ChipiCoin/ChipiCoinGpuMiner/blob/main/givers.ts
+
+Givers of GRAM:
+
+https://github.com/TrueCarry/JettonGramGpuMiner/blob/main/givers.js
+https://github.com/TrueCarry/JettonGramGpuMiner/blob/main/givers.ts
+
+In case you want to mine another POW Coin just update your givers.
