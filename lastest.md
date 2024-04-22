@@ -1,1 +1,1 @@
-lolversion= 1.88 
+lolversion=1.88 
