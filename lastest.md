@@ -1,1 +1,1 @@
-lolversion=1.88 
+lolMiner 1.88
