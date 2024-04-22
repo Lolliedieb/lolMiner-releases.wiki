@@ -1,1 +1,1 @@
-lolversion=lolMiner 1.88
+lolversion="lolMiner 1.88"
