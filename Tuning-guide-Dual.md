@@ -1,14 +1,14 @@
-The algorithm ETHASH/ETCHASH/UBQHASH are memory dependence, and the algorithm TON is Core dependence.
+The algorithm FISH-HASH/AUTOLYKOS2/ETHASH are memory dependence, and the algorithm GRAM and PYRIN is Core dependence.
 
 A good basis to start it is to use our actual OC Profile for Ethash, for Nvidia and AMD.
 ## **Remember increase Core will increase Watts, check that your PSU is prepared.**
 
-If you want to increase your TON Speed, you just need to increase the Core of the GPUs, we can see in the next photo a 3070 example how Speed of TON increase according to the increase of the Core of the GPU. ETH remaings the same speed but TON increases.
+If you want to increase your GRAM or PYRIN Speed, you just need to increase the Core of the GPUs, we can see in the next photo a 3070 example how Speed of GRAM or PYRIN increase according to the increase of the Core of the GPU. ETHASH remaings the same speed but GRAM increases.
 
 ![Core Increase](https://i.ibb.co/tX4PkPY/Core-Increase.jpg)
 
-* 3070 Core 765 Mhz gives = 658Mhs in TON meanwhile ETH is the same
-* 3070 Core 975 Mhz gives = 945Mhs in TON meanwhile ETH is the same
+* 3070 Core 765 Mhz gives = 658Mhs in GRAM meanwhile ETH is the same
+* 3070 Core 975 Mhz gives = 945Mhs in GRAM meanwhile ETH is the same
 
 ### Nvidia
 | GPU           | Core  |
@@ -62,30 +62,8 @@ If you want to increase your TON Speed, you just need to increase the Core of th
 **Core Voltage**, remember to increase it if you increase your Core Value. If you don't do it GPUs will crash.
 
 ## --dualfactor (Since lolMiner 1.51)
-It is build in a way such that the hashrate of the Ton / Aleph solver will be dualfactor * Eth hash rate. So for example if the factor is 25 and the Eth hash rate is 59.5 mh/s, then the dual hash rate will be 25 times 59.5 mh/s = 1487,5 mh/s. The maximum dual factor at the moment is 64, a value of 0 will disable dual mining on the GPU. Using the parameter will skip all tuning of the dual algorithm and set the ratio directly after DAG build. Note that if you turn the value too high, then the Ethash hash rate might fall, turning it lower usually decreases energy intake.
+It is build in a way such that the hashrate of the Gram / Pyrin solver will be dualfactor * Eth hash rate. So for example if the factor is 25 and the fish-hash rate is 59.5 mh/s, then the dual hash rate will be 25 times 59.5 mh/s = 1487,5 mh/s. The maximum dual factor at the moment is 64, a value of 0 will disable dual mining on the GPU. Using the parameter will skip all tuning of the dual algorithm and set the ratio directly after DAG build. Note that if you turn the value too high, then the fishhash rate might fall, turning it lower usually decreases energy intake.
 
-## --maxdualimpact
-To limit the impact of dual mining to the hashrate of the primary algrorithm, we have to use the parameter --maxdualimpact. Can be a comma separated list of values, * can be used to skip over a card (what means using its default)
-
-| GPU           | Default  |
-| ------------- | -------------|
-| Ampere        | 0.5 |
-| Turing        | 4.0 |
-| Polaris       | 3.0 |
-| Navi          | 0.75 |
-| Big Navi      | 0.75 |
-
-If you increase the value, it will make more TON and less ETH, that values are quite a sweet post
-
-* Reducing in Ampere to values like 0.1 will reduce TON and also Watts
-* Reducing in Turing will be a bottleneck for TON. 
-* Navi and Big Navi sometimes are not affected for these changes
-
-* --maxdualimpact 0,*,5,0.5 :
-0. GPU value 0, nearly no TON Mining
-1. GPU value default
-2. GPU value 5
-3. GPU value 0.5
 
 **Remember, each change of a Core Value, need to restart the miner to see the effect.**
 
