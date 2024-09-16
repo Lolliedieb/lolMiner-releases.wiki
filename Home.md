@@ -3,7 +3,7 @@
 * [lolMiner Extra Parameters](https://github.com/Lolliedieb/lolMiner-releases/wiki/lolMiner-Extra-Parameters-(English)) 
 * [lolMiner Bridge Pyrin](https://github.com/Lolliedieb/lolMiner-releases/wiki/Bridge-for-Pyrin-to-mine-to-the-Node)
 * [Dual & Split mining options from 1.43](https://github.com/Lolliedieb/lolMiner-releases/wiki/lolMiner-1.43-dual-and-split-mining-options)
-* [Guide to configure Dual Mining IRON/BLOCX/KLS + GRAM/PYI](https://github.com/Lolliedieb/lolMiner-releases/wiki/Example-to-configure-Dual-Mining)
+* [Guide to configure Dual Mining IRON/BLOCX/KLS + GRAM/PYI](https://github.com/Lolliedieb/lolMiner-releases/wiki/Guide-to-configure-Dual-Mining)
 * [Guide Tuning Dual Mining IRON/BLOCX/KLS + GRAM/PYRIN](https://github.com/Lolliedieb/lolMiner-releases/wiki/Tuning-guide-Dual)
 * [Guide KStratum in HiveOS for directly mine to a Node](https://github.com/Lolliedieb/lolMiner-releases/wiki/Guide-KStratum-in-HiveOS-(Kaspa-Mining-directly-to-a-Node))
 * [Guide KStratum in HiveOS for directly mine to a Node in DUAL](https://github.com/Lolliedieb/lolMiner-releases/wiki/Guide-KStratum-in-HiveOS-DUAL-(Kaspa-Mining-directly-to-a-Node))
