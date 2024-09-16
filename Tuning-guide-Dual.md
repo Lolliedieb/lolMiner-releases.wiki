@@ -57,7 +57,7 @@ If you want to increase your GRAM or PYRIN Speed, you just need to increase the 
 | 6800XT        | 1250 - 2000 |
 | 6900XT        | 1250 - 2000 |
 
-**Memory** use your actual ETH/ETC/UBQH Values
+**Memory** use your actual FISHHASH/AUTOLYKOS2/ETH/ETC/UBQH Values 
 
 **Core Voltage**, remember to increase it if you increase your Core Value. If you don't do it GPUs will crash.
 
