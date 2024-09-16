@@ -4,9 +4,7 @@ We should download the zip file and extract in the normal lolMiner folder.
 
 Windows New 1.90 (1.3.0) :
 
-
-[lolzil.zip](https://github.com/user-attachments/files/17011947/lolzil.zip)
-
+[lolzil.zip](https://github.com/user-attachments/files/17012223/lolzil.zip)
 
 Linux/mmpOS/HiveOS: https://github.com/Lolliedieb/lolMiner-releases/releases/download/1.88/lolminer-1.88.ZIL.tar.gz
 
