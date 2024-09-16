@@ -11,7 +11,7 @@ We should also considered that our PSU is able to support some extra Watts.
 
 Here is what we will get after configuring it.
 
-Just configure your normal ETH/ETC/UBQHASH flightsheet/profile/wallet and go to:
+Just configure your normal IRON/BLOCX/KLS flightsheet/profile/wallet and go to:
 
 ***
 
